@@ -1,6 +1,6 @@
 I am a Computer Engineering student in Bogazici University.
 
-I am from Eskisehir. I graduated from Turkish Naval High School which is located in Heybeliada.
+I am from Eskisehir. I graduated from Turkish Naval Military High School which is located in Heybeliada.
 
 I started coding in java. I have several Android apps and I like Android Development. I am kind of familiar with C, C++, Python, PHP, Html, css.
 
