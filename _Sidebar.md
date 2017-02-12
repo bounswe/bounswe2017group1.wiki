@@ -11,4 +11,4 @@
 * Ceyhun Uzunoğlu
 * Mehmet Sefa Balık
 * Umutcan Uvut
-* Methmet Gülşen
+* Mehmet Gülşen
