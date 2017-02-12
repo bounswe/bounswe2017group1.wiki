@@ -4,7 +4,7 @@
 
 # Members
 * Abdullah Furkan Ilısu
-* [Hakan Şirin(Communicator)] (https://github.com/bounswe/bounswe2017group1/wiki/Hakan-Sirin)
+* [Hakan Şirin](Communicator) (https://github.com/bounswe/bounswe2017group1/wiki/Hakan-Sirin)
 * Taha Metin Bayi
 * Erkan Karagöz
 * Mustafa Feyzioğlu
