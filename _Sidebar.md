@@ -11,4 +11,5 @@
 * Ceyhun Uzunoğlu
 * Mehmet Sefa Balık
 * Umutcan Uvut
-* Mehmet Gülşen
+* [Mehmet Gülşen]
+(https://github.com/bounswe/bounswe2017group1/wiki/Mehmet-G%C3%BCl%C5%9Fen)
