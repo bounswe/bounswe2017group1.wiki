@@ -2,8 +2,8 @@
 * [Meeting 1 - 07.02.2017]
 (https://github.com/bounswe/bounswe2017group1/wiki/Meeting-1-Notes)
 
-#Assignments
-API Research
+# Assignments
+* API Research
 
 # Members
 * [Hakan Şirin (Communicator)](https://github.com/bounswe/bounswe2017group1/wiki/Hakan-Sirin)
