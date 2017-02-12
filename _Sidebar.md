@@ -9,7 +9,7 @@
 * Erkan Karagöz
 * Mustafa Feyzioğlu
 * Ceyhun Uzunoğlu
-* Mehmet Sefa Balık
+* [Mehmet Sefa Balık](https://github.com/bounswe/bounswe2017group1/wiki/Mehmet-Sefa-Bal%C4%B1k)
 * Umutcan Uvut
 * [Mehmet Gülşen]
 (https://github.com/bounswe/bounswe2017group1/wiki/Mehmet-G%C3%BCl%C5%9Fen)
