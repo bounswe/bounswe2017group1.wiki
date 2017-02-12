@@ -5,5 +5,5 @@ I am from Eskisehir. I graduated from Turkish Naval Military High School which i
 I started coding in java. I have several Android apps and I like Android Development. I am kind of familiar with C, C++, Python, PHP, Html, css.
 
 I attend yatch and sailing races at weekends, and I have been sailing for 5 years.
-
+![](http://hizliresim.com/vXkEyp)
 Contact: mehmetsefa2644@gmail.com - Skype: mehmetsefablk
