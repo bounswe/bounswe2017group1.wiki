@@ -3,8 +3,8 @@
 (https://github.com/bounswe/bounswe2017group1/wiki/Meeting-1-Notes)
 
 # Members
+* [Hakan Şirin (Communicator)](https://github.com/bounswe/bounswe2017group1/wiki/Hakan-Sirin)
 * Abdullah Furkan Ilısu
-* [Hakan Şirin](Communicator) (https://github.com/bounswe/bounswe2017group1/wiki/Hakan-Sirin)
 * Taha Metin Bayi
 * Erkan Karagöz
 * Mustafa Feyzioğlu
