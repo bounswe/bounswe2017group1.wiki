@@ -61,6 +61,19 @@ twitter set "hello world"
 And here is the proud result
 ![](https://cloud.githubusercontent.com/assets/13136199/22882322/30eb1b46-f1f3-11e6-9d2d-2b05dbcdacc9.png)
 
+##**Another Twitter API Library for Python**
+ 
+Tweepy is open-sourced, hosted on https://github.com/tweepy/tweepy and enables Python to communicate with Twitter platform and use its API.
+
+Installing tweepy is easy: pip install tweepy
+
+##**Using Tweepy**
+
+Tweepy supports accessing Twitter via Basic Authentication and the newer method, OAuth. Twitter has stopped accepting Basic Authentication so OAuth is now the only way to use the Twitter API.
+
+Here is a sample of how to access the Twitter API using tweepy with OAuth:
+![tweepy_oauth](https://www.dropbox.com/s/egywusn2owob0ta/tweepy_ss.png?dl=1)
+
 #**What can we do with the Twitter-API?**
 
 ##**Introduction to Twitter Streaming API**
