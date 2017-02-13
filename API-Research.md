@@ -149,6 +149,22 @@ References:
 
 ***
 
+##**History of the Twitter API**
+
+On September 20, 2006 Twitter introduced the Twitter API to the world with that blog post:
+
+[https://blog.twitter.com/2006/introducing-the-twitter-api]
+
+The first version of Twitter’s API was a free-for-all and instant hit. It opened up a lot of the social network’s inner workings to developers, enabling full access to tweets and content published by users on Twitter. Any developer could use the API — they simply needed to authenticate using the username/password combination of their regular Twitter account. No further limitations were imposed.
+
+Almost from the very beginning, API usage generated more traffic than end-users did. In 2007, Twitter’s API traffic amounted to ten times that of Twitter’s main site, which had reportedly increased to twenty times the main site by 2009.In 2010, ProgrammableWeb reported that a staggering 75% of Twitter’s traffic came from third-party applications.
+
+Among the early third party apps, TinyURL and bit.ly enabled URL shortening within tweets, Summize offered up the first full-text search engine on top of Twitter, TwitPic let Twitter users share pictures, and Tweetie — not Twitter — built the first Twitter iPhone client.
+
+
+
+***
+
 #**INSTAGRAM API**
 
 Instagram is one of the popular social media platforms. Apart from the social media feature of the Instagram, it is a very successful startup that we as computer engineering students should take as a model. Instagram is founded in 2010 and is sold to Facebook for 1 billion dollars. 
@@ -178,3 +194,9 @@ https://www.sitepoint.com/conquering-instagram-with-php-and-the-instagram-api/
 https://www.instagram.com/developer/
 
 http://pythoncentral.io/introduction-to-tweepy-twitter-for-python/
+
+https://en.wikipedia.org/wiki/Twitter
+
+http://nordicapis.com/twitter-10-year-struggle-with-developer-relations/
+
+http://computationalculture.net/article/objects-of-intense-feeling-the-case-of-the-twitter-api
