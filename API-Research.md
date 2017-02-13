@@ -117,3 +117,5 @@ https://code.tutsplus.com/tutorials/building-with-the-twitter-api-getting-starte
 https://dev.twitter.com/streaming/
 
 https://www.sitepoint.com/conquering-instagram-with-php-and-the-instagram-api/
+
+https://www.instagram.com/developer/
