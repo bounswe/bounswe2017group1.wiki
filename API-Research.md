@@ -62,6 +62,19 @@ And here is the proud result
 
 #**What can we do with the Twitter-API?**
 
+#**Introduction to Twitter Streaming API**
+
+When we want to have access to tweets and notifications in real time from Twitter, we use the Twitter Streaming API. Although it sounds useful, since we are trying to get a stream of data, it requires high-performance and a steady connection.
+
+Three different versions of the Twitter Streaming API are the following.
+
+1. The Public Stream: It is used to access public data. It is generally used to access public tweeets, hashtag filters, etc.
+2. The User Stream: It is used to follow the authenticated user's data stream. However, it shouldn't be used to connect to multiple users from the same machine.
+3. Site Streams: It allows services to access information about a large number of users. It is used extensively by web sites or mobile push services. It requires approval from Twitter to use this service, however since they are in closed beta, they are not accepting applications now.
+
+The goal of the streaming application is useful for recording the received information about user(s) as fast as possible. While doing this, REST API can be used to get extensive information. This process is also called "hydrating".
+
+The REST API cannot be used extensively since it is subjected to different kind of limits by Twitter. However, there is no need for such limits for the Streaming API since the data is send to your server as it is received.
 
 
 ##**References**
@@ -73,3 +86,7 @@ https://dev.twitter.com/overview/api
 https://apps.twitter.com/
 
 https://www.youtube.com/watch?v=Ur2AQKoGbbA
+
+https://code.tutsplus.com/tutorials/building-with-the-twitter-api-getting-started--cms-22192
+
+https://dev.twitter.com/streaming/
