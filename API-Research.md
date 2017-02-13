@@ -3,7 +3,8 @@
 API stands for the abbreviation application programming interface. As is already apparent from the term, APIs are essentially interfaces. An interface allows communication and interaction between two systems. In this way, the user is able to communicate with the user via a computer.
 However, when APIs are spoken of in the Internet, so-called web service APIs or Web APIs are often meant, interfaces to and from websites and web applications. The best example is twitter api.
 
-#**How to install and use the Twitter-API**
+#**TWITTER API**
+##**How to install and use the Twitter-API**
 
 First you need to go https://apps.twitter.com/ and login with your twitter account. Then you can create an application and get a API key related to that application and our twitter account. Beware consumer key(API key) should never be human readable in your application because people can get the private data in your twitter account with that key.
 After we get our key we can start using the API. In this tutorial I will use python and related twitter library. If you are a first time user like me you can easily download the library by using pip package manager or a program like that. For **pip** the related terminal command is gonna be:
@@ -62,7 +63,7 @@ And here is the proud result
 
 #**What can we do with the Twitter-API?**
 
-#**Introduction to Twitter Streaming API**
+##**Introduction to Twitter Streaming API**
 
 When we want to have access to tweets and notifications in real time from Twitter, we use the Twitter Streaming API. Although it sounds useful, since we are trying to get a stream of data, it requires high-performance and a steady connection.
 
@@ -76,7 +77,7 @@ The goal of the streaming application is useful for recording the received infor
 
 The REST API cannot be used extensively since it is subjected to different kind of limits by Twitter. However, there is no need for such limits for the Streaming API since the data is send to your server as it is received.
 
-#**Twitter Search API**
+##**Twitter Search API**
 
 The Search API is part of REST API of Twitter. It allows user to search a query and returns related tweets. It is similar to search in Twitter's webpage except it just searches past week's tweets. In order to access tweets older than one week, Streaming API can be more beneficial.
 
@@ -115,6 +116,8 @@ https://www.youtube.com/watch?v=Ur2AQKoGbbA
 https://code.tutsplus.com/tutorials/building-with-the-twitter-api-getting-started--cms-22192
 
 https://dev.twitter.com/streaming/
+
+https://dev.twitter.com/rest/public/search
 
 https://www.sitepoint.com/conquering-instagram-with-php-and-the-instagram-api/
 
