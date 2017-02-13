@@ -74,6 +74,10 @@ Tweepy supports accessing Twitter via Basic Authentication and the newer method,
 Here is a sample of how to access the Twitter API using tweepy with OAuth:
 ![tweepy_oauth](https://www.dropbox.com/s/egywusn2owob0ta/tweepy_ss.png?dl=1)
 
+And here, I have some projects which I used Tweepy Twitter API:  
+[TwitterBot](https://github.com/frknilisu/PyCharmProjects/tree/master/TwitterBot)  
+[Twitter_Commenter](https://github.com/frknilisu/PyCharmProjects/tree/master/twitter_commenter) 
+
 #**What can we do with the Twitter-API?**
 
 ##**Introduction to Twitter Streaming API**
