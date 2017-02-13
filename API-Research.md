@@ -76,6 +76,24 @@ The goal of the streaming application is useful for recording the received infor
 
 The REST API cannot be used extensively since it is subjected to different kind of limits by Twitter. However, there is no need for such limits for the Streaming API since the data is send to your server as it is received.
 
+#**Twitter Search API**
+
+The Search API is part of REST API of Twitter. It allows user to search a query and returns related tweets. It is similar to search in Twitter's webpage except it just searches past week's tweets. In order to access tweets older than one week, Streaming API can be more beneficial.
+
+Search API is easy to use. We just need to replace below code's \<query\> part with a valid query.
+```
+https://api.twitter.com/1.1/search/tweets.json?q=<query>
+```
+###**Query Examples**
++ \#haiku \#poetry
++ "happy hour" :)
+
+Queries should be url encoded before copied to \<query\> paramater.
+
+###**Url Encoded Examples**
++ %23haiku+%23poetry
++ %22happy%20hour%22%20%3A%29
+
 #**INSTAGRAM API**
 
 Instagram is one of the popular social media platforms. Apart from the social media feature of the Instagram, it is a very successful startup that we as computer engineering students should take as a model. Instagram is founded in 2010 and is sold to Facebook for 1 billion dollars. 
