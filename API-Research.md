@@ -25,4 +25,7 @@ After that we have everything to use twitter API in our favorite programming lan
 https://www.quora.com/What-is-an-API-4
 
 https://dev.twitter.com/overview/api
+
 https://apps.twitter.com/
+
+https://www.youtube.com/watch?v=Ur2AQKoGbbA
