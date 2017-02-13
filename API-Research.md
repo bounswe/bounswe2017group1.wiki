@@ -16,7 +16,7 @@ https://pypi.python.org/pypi/twitter
 
 After that we have everything to use twitter API in our favorite programming language **Python**. 
 ##Terminal usage
-As well as we can use the API in the program we created, we can easily use it also in our terminal. An example terminal feed is:
+As well as we can use the API in the program we created, we can directly access the API using our terminal. An example terminal feed is:
 ```
 Hakans-MacBook-Pro:twitterAPI hakansirin$ twitter
 Hi there! We're gonna get you all set up to use the Command-Line Tool.
