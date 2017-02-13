@@ -139,3 +139,5 @@ https://dev.twitter.com/rest/public/search
 https://www.sitepoint.com/conquering-instagram-with-php-and-the-instagram-api/
 
 https://www.instagram.com/developer/
+
+http://pythoncentral.io/introduction-to-tweepy-twitter-for-python/
