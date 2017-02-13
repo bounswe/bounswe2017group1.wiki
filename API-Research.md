@@ -123,7 +123,7 @@ One of the use case of Bluemix is sending tweet emails. We can describe the scen
 Twitter API gets the tweets that include keywords and give these outputs to function part which includes JavaScript codes and HTML text for email view. And the function part gives the HTML email output to email part as an input. This is an example of the function part's content:
 ![](https://drive.google.com/open?id=0B-Rzyciz_7dcYV9xa2pIZzZPWkE)
 
-In twitter part, there is no code for authentication. When you click the "Twitter ID" pencil image, it will redirect you to Twitter![](https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTLI2eYb-00ut-tvnzT73XWbyQimXf1iggM5w3BtUVq6nv--VQa2lmxJyU) page. When you enter your Twitter account, simultaneously your API authentication also will be handled. This is my test account ID and my test keywords in "for" section:
+In twitter part, there is no code for authentication. When you click the "Twitter ID" pencil image, it will redirect you to Twitter page. When you enter your Twitter account, simultaneously your API authentication also will be handled. This is my test account ID and my test keywords in "for" section:
 ![](https://drive.google.com/open?id=0B-Rzyciz_7dcNzM5U0ZPUHdVRTg)
 
 When Bluemix catch a tweet with Twitter API, it will send an email. You need an gmail account to send these emails. This is the email part of the NodeRed, "To" section is for which email addresses you want to send the emails and "Userid - Password" sections for information of sender gmail account:
