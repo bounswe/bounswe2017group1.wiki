@@ -118,10 +118,10 @@ Queries should be url encoded before copied to \<query\> paramater.
 IBM Bluemix is a cloud platform that fits into the PaaS in "aaS" categories. Bluemix has so many solutions with using many great APIs and therefore developing an app is so easy in Bluemix. 
 
 One of the use case of Bluemix is sending tweet emails. We can describe the scenario as; If someone twits a tweet that includes your predefined keywords, your app will send you an email of this tweet. In NodeRed interface, you can plug one API to another in Bluemix. So our use case chart look like this:
-![](https://drive.google.com/open?id=0B-Rzyciz_7dcNFVGRF9QNG5qUkU)
+![](https://cloud.githubusercontent.com/assets/17744226/22898185/04d3ff0a-f22f-11e6-89f6-53f74c914594.png)
 
 Twitter API gets the tweets that include keywords and give these outputs to function part which includes JavaScript codes and HTML text for email view. And the function part gives the HTML email output to email part as an input. This is an example of the function part's content:
-![](https://drive.google.com/open?id=0B-Rzyciz_7dcYV9xa2pIZzZPWkE)
+![](https://cloud.githubusercontent.com/assets/17744226/22898196/0a9ecece-f22f-11e6-987c-77e971f4da14.png)
 
 In twitter part, there is no code for authentication. When you click the "Twitter ID" pencil image, it will redirect you to Twitter page. When you enter your Twitter account, simultaneously your API authentication also will be handled. This is my test account ID and my test keywords in "for" section:
 ![](https://drive.google.com/open?id=0B-Rzyciz_7dcNzM5U0ZPUHdVRTg)
