@@ -58,7 +58,7 @@ As well as you can see this is the most basic command you can write and it retur
 twitter set "hello world"
 ```
 And here is the proud result
-![](https://drive.google.com/file/d/0BxfdmDArVffubjFrMW9zU0cwMFk/view?usp=sharing)
+![](https://cloud.githubusercontent.com/assets/13136199/22882322/30eb1b46-f1f3-11e6-9d2d-2b05dbcdacc9.png)
 #**What can we do with the Twitter-API?**
 
 
