@@ -76,6 +76,13 @@ The goal of the streaming application is useful for recording the received infor
 
 The REST API cannot be used extensively since it is subjected to different kind of limits by Twitter. However, there is no need for such limits for the Streaming API since the data is send to your server as it is received.
 
+#**INSTAGRAM API**
+
+Instagram is one of the popular social media platforms. Apart from the social media feature of the Instagram, it is a very successful startup that we as computer engineering students should take as a model. Instagram is founded in 2010 and is sold to Facebook for 1 billion dollars. 
+
+Instagram also has a very useful API as many big companies does.We, as users, can interact with data such as user info, likes, comments etc. For example, we can search for images that are taken at a specific location and time. To explain further, we can search for images that are taken around Blue Mosque in specific time.
+
+Thanks to Instagram's excellent API, many useful applications have been developed such as witness finding app for crimes etc. API allows us to **post comments** or **like specific media**, but unfortunately, we can not upload media for now. To take information about full functionalities of Instagram API, you can always look at [the documentation](https://instagram.com/developer/endpoints/). 
 
 ##**References**
 
@@ -90,3 +97,5 @@ https://www.youtube.com/watch?v=Ur2AQKoGbbA
 https://code.tutsplus.com/tutorials/building-with-the-twitter-api-getting-started--cms-22192
 
 https://dev.twitter.com/streaming/
+
+https://www.sitepoint.com/conquering-instagram-with-php-and-the-instagram-api/
