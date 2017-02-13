@@ -112,29 +112,40 @@ Queries should be url encoded before copied to \<query\> paramater.
 + %23haiku+%23poetry
 + %22happy%20hour%22%20%3A%29
 
+***
+
 ##**TWITTER API USE CASE:**
 ###**Sending email of tweets which include our keywords with IBM Bluemix NodeRed**
 
 IBM Bluemix is a cloud platform that fits into the PaaS in "aaS" categories. Bluemix has so many solutions with using many great APIs and therefore developing an app is so easy in Bluemix. 
 
 One of the use case of Bluemix is sending tweet emails. We can describe the scenario as; If someone twits a tweet that includes your predefined keywords, your app will send you an email of this tweet. In NodeRed interface, you can plug one API to another in Bluemix. So our use case chart look like this:
-![](https://cloud.githubusercontent.com/assets/17744226/22898185/04d3ff0a-f22f-11e6-89f6-53f74c914594.png)
+
+![](https://cloud.githubusercontent.com/assets/17744226/22898615/9aa4c54a-f230-11e6-9095-1a5d79b9ef57.png)
 
 Twitter API gets the tweets that include keywords and give these outputs to function part which includes JavaScript codes and HTML text for email view. And the function part gives the HTML email output to email part as an input. This is an example of the function part's content:
-![](https://cloud.githubusercontent.com/assets/17744226/22898196/0a9ecece-f22f-11e6-987c-77e971f4da14.png)
+
+![](https://cloud.githubusercontent.com/assets/17744226/22898733/0a54bbb6-f231-11e6-860e-cce7561f1632.png)
 
 In twitter part, there is no code for authentication. When you click the "Twitter ID" pencil image, it will redirect you to Twitter page. When you enter your Twitter account, simultaneously your API authentication also will be handled. This is my test account ID and my test keywords in "for" section:
-![](https://drive.google.com/open?id=0B-Rzyciz_7dcNzM5U0ZPUHdVRTg)
 
-When Bluemix catch a tweet with Twitter API, it will send an email. You need an gmail account to send these emails. This is the email part of the NodeRed, "To" section is for which email addresses you want to send the emails and "Userid - Password" sections for information of sender gmail account:
-![](https://drive.google.com/open?id=0B-Rzyciz_7dcX2lqREFmVlh3S3c)
+![](https://cloud.githubusercontent.com/assets/17744226/22898816/61898e2a-f231-11e6-81ab-bbb98cff7c11.png)
+
+When Bluemix catch a tweet with Twitter API, it will send an email. You need a gmail account to send these emails. This is the email part of the NodeRed, "To" section is for which email addresses you want to send the emails and "Userid - Password" sections for information of sender gmail account:
+
+![](https://cloud.githubusercontent.com/assets/17744226/22898616/9aa59bbe-f230-11e6-82c7-846a84ccafc6.png)
 
 I used "test123123" as an keyword and I got this email. I am putting this as an example email view:
-![](https://drive.google.com/open?id=0B-Rzyciz_7dcSHRhMlBNZGVmaGs)
+
+![](https://cloud.githubusercontent.com/assets/17744226/22898906/a7f91dc6-f231-11e6-8f5a-e24490dfcd6b.png)
 
 That was one of the simple use of the Twitter API.
 
-References: [https://www.ibm.com/cloud-computing/bluemix/](https://www.ibm.com/cloud-computing/bluemix/)
+References: 
+
+* [https://www.ibm.com/cloud-computing/bluemix/](https://www.ibm.com/cloud-computing/bluemix/)
+* [https://console.ng.bluemix.net/catalog/services/insights-for-twitter](https://console.ng.bluemix.net/catalog/services/insights-for-twitter)
+* [https://dev.twitter.com/rest/reference](https://dev.twitter.com/rest/reference)
 
 ***
 
