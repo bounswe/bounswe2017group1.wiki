@@ -17,6 +17,7 @@ https://pypi.python.org/pypi/twitter
 After that we have everything to use twitter API in our favorite programming language **Python**. 
 ##Terminal usage
 As well as we can use the API in the program we created, we can easily use it also in our terminal. An example terminal feed is:
+```
 Hakans-MacBook-Pro:twitterAPI hakansirin$ twitter
 Hi there! We're gonna get you all set up to use the Command-Line Tool.
 
@@ -51,7 +52,7 @@ https://t.co/h5U9jHWbvQ https://t.co/WCdYvKgIiY
 @cnnturk İşte #SevgililerGünü öncesi "gerçek aşk"ı bizlere hatırlatan Türkiye'nin unutulmaz aşkları https://t.co/4rnkdpIvan https://t.co/JzucGUocXt
 @beINSPORTS_TR İşte Aslan'ın yeni otobüsü https://t.co/Eh4xciO72q https://t.co/jAbxRskl16
 @cnnturk Sağlık Bakanlığı Suriye'ye yeni hastaneler kuracak https://t.co/Itr0RyRW6P https://t.co/5UcGopmXQU
-
+```
 As well as you can see this is the most basic command you can write and it returns the recently shared tweets. You can also do more complicated commands. Here is the "Hello World" for Twitter API.
 ```
 twitter set "hello world"
