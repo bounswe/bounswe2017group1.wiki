@@ -16,6 +16,47 @@ https://pypi.python.org/pypi/twitter
 
 After that we have everything to use twitter API in our favorite programming language **Python**. 
 ##Terminal usage
+As well as we can use the API in the program we created, we can easily use it also in our terminal. An example terminal feed is:
+Hakans-MacBook-Pro:twitterAPI hakansirin$ twitter
+Hi there! We're gonna get you all set up to use the Command-Line Tool.
+
+In the web browser window that opens please choose to Allow
+access. Copy the PIN number that appears on the next page and paste or
+type it here:
+
+Opening: https://api.twitter.com/oauth/authorize?oauth_token=siJNUQAAAAAAAiceAAABWjctXWk
+
+Please enter the PIN: *******
+
+That's it! Your authorization keys have been written to /Users/hakansirin/.twitter_oauth.
+@cnnturk RT @CNNTURKSpor Vitoria Guimaraes - Porto: 0-2 (Maç Özeti) https://t.co/IZ3Yf7yC9Y https://t.co/FkpGcZtmFt
+@ahmethc RT @turan_karlidag Güzel ifade etmişsiniz elinize sağlık @ahmethc https://t.co/uA5EIv4fqH
+@ntv ABD'nin en pahalı üniversiteleri belli oldu https://t.co/hIj64lPFV7 https://t.co/GmsIsqPInn
+@cnnturk RT @cnnturktekno Gördüğünüz bu tavşan aslında 'tavşan' değil https://t.co/L5TITt1QEn https://t.co/OOCHqtAZQS
+@cnnturk RT @CNNTURKSpor İşte Hamit Altıntop'un yeni takımındaki ilk maçı (Maç Özeti) https://t.co/cQCnsfAj1z https://t.co/cq8CE1tRKY
+@ntv Cumhurbaşkanı Erdoğan: DEAŞ Müslümanların yüz karasıdır https://t.co/wVf88x0w8N https://t.co/mSDcOzxVQZ
+@ntvspor Eyof'ta yarışlar başladı
+https://t.co/1geJMeZS0S https://t.co/KLElnOSICg
+@cnnturk RT @cnnturkoto Honda daralan pazarda Civic’le genişliyor https://t.co/gV7ldT1kSg https://t.co/L579ctUE0o
+@cnnturk RT @CNNTURKSpor Dursun Özbek'i İETT'ye bu fotoğrafla şikayet ettiler https://t.co/eN3hb9PDd9 İETT gerçek sandı https://t.co/YMesNy8X2j
+@cnnturk RT @CNNTURKSpor Mehmet Demirkol Galatasaray'ı eleştirdi: Başka yerde paket ederler  https://t.co/IiiMbbL6qj https://t.co/MTKvjeWGvg
+@cnnturk İstanbul'da 'Çarkıfelek' operasyonu: Polis bile gözaltına alındı https://t.co/KLpl08Amqw https://t.co/JkihHfLL7Y
+@cnnturk RT @cnnturkrenk Resmen gülümseyen 30 hayvan https://t.co/Iomizfo3tU https://t.co/ahMLB0o8pw
+@cnnturk Antalya'da DEAŞ operasyonu: 9 Suriyeli gözaltında https://t.co/6Zion7rixe https://t.co/PrVWtz2XZO
+@cnnturk Yavru kedi salça kutusuna sıkıştı itfaiye kurtardı https://t.co/iidlWkEwXA https://t.co/9ge5NNv2IL
+@ntv #WhatsApp'ın yeni güvenlik özelliği nasıl aktif hale getirilir? https://t.co/I5cNPulI3Z https://t.co/55t6QNDmrG
+@cnnturk RT @CNNTURKSpor Arda Turan'ın Şampiyonlar Ligi talihsizliği https://t.co/0IoInt8VDW https://t.co/rqPUmvxSDO
+@ntvspor Güneş, Hapoel 11'ini belirledi
+https://t.co/h5U9jHWbvQ https://t.co/WCdYvKgIiY
+@cnnturk İşte #SevgililerGünü öncesi "gerçek aşk"ı bizlere hatırlatan Türkiye'nin unutulmaz aşkları https://t.co/4rnkdpIvan https://t.co/JzucGUocXt
+@beINSPORTS_TR İşte Aslan'ın yeni otobüsü https://t.co/Eh4xciO72q https://t.co/jAbxRskl16
+@cnnturk Sağlık Bakanlığı Suriye'ye yeni hastaneler kuracak https://t.co/Itr0RyRW6P https://t.co/5UcGopmXQU
+
+As well as you can see this is the most basic command you can write and it returns the recently shared tweets. You can also do more complicated commands. Here is the "Hello World" for Twitter API.
+```
+twitter set "hello world"
+```
+And here is the proud result
 
 
 #**What can we do with the Twitter-API?**
