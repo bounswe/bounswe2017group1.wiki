@@ -112,6 +112,32 @@ Queries should be url encoded before copied to \<query\> paramater.
 + %23haiku+%23poetry
 + %22happy%20hour%22%20%3A%29
 
+##**TWITTER API USE CASE:**
+###**Sending email of tweets which include our keywords with IBM Bluemix NodeRed**
+
+IBM Bluemix is a cloud platform that fits into the PaaS in "aaS" categories. Bluemix has so many solutions with using many great APIs and therefore developing an app is so easy in Bluemix. 
+
+One of the use case of Bluemix is sending tweet emails. We can describe the scenario as; If someone twits a tweet that includes your predefined keywords, your app will send you an email of this tweet. In NodeRed interface, you can plug one API to another in Bluemix. So our use case chart look like this:
+![](https://drive.google.com/open?id=0B-Rzyciz_7dcNFVGRF9QNG5qUkU)
+
+Twitter API gets the tweets that include keywords and give these outputs to function part which includes JavaScript codes and HTML text for email view. And the function part gives the HTML email output to email part as an input. This is an example of the function part's content:
+![](https://drive.google.com/open?id=0B-Rzyciz_7dcYV9xa2pIZzZPWkE)
+
+In twitter part, there is no code for authentication. When you click the "Twitter ID" pencil image, it will redirect you to Twitter![](https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTLI2eYb-00ut-tvnzT73XWbyQimXf1iggM5w3BtUVq6nv--VQa2lmxJyU) page. When you enter your Twitter account, simultaneously your API authentication also will be handled. This is my test account ID and my test keywords in "for" section:
+![](https://drive.google.com/open?id=0B-Rzyciz_7dcNzM5U0ZPUHdVRTg)
+
+When Bluemix catch a tweet with Twitter API, it will send an email. You need an gmail account to send these emails. This is the email part of the NodeRed, "To" section is for which email addresses you want to send the emails and "Userid - Password" sections for information of sender gmail account:
+![](https://drive.google.com/open?id=0B-Rzyciz_7dcX2lqREFmVlh3S3c)
+
+I used "test123123" as an keyword and I got this email. I am putting this as an example email view:
+![](https://drive.google.com/open?id=0B-Rzyciz_7dcSHRhMlBNZGVmaGs)
+
+That was one of the simple use of the Twitter API.
+
+References: [https://www.ibm.com/cloud-computing/bluemix/](https://www.ibm.com/cloud-computing/bluemix/)
+
+***
+
 #**INSTAGRAM API**
 
 Instagram is one of the popular social media platforms. Apart from the social media feature of the Instagram, it is a very successful startup that we as computer engineering students should take as a model. Instagram is founded in 2010 and is sold to Facebook for 1 billion dollars. 
