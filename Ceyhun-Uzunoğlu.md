@@ -19,3 +19,4 @@ I also wrote simple codes with **Java**, **C++**, **JavaScript**, **AngularJS**,
 I am familiar with Django framework at beginner level knowledge.
 
 ***
+Contact: ceyhunuzngl@gmail.com
