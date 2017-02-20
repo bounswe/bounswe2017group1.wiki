@@ -49,6 +49,3 @@ Roughly outlined for further evaluation. **It is not the preferred style.**
    * 2.1.2 Web annotation protocol (based on LDP) shall used to store annotations
    * 2.1.3 The World Wide Consortium (W3C) who works on all Web standards has introduced standards for representing annotations and their management.
    * 2.1.4 JSON-LD should be used for annotation representation as described in the W3C documentation.
-
-### 5. Authentication Requirements 
-go to 1.1!
