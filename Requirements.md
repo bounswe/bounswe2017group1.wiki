@@ -56,4 +56,4 @@
 ### 2.3 Failure Management
 
    * 2.3.1 FURKAN SHALL DUZELTECEK
-
+### 2.4 Plug-in Requirements
