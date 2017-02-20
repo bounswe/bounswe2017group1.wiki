@@ -13,7 +13,7 @@ Roughly outlined for further evaluation. **It is not the preferred style.**
    2.1.2 Heritage items shall have a description.
 2.2 Heritage items shall support media representations.
    2.2.1 Heritage items can be voice records.
-   2.2.2 Heritage Items can be voice pictures.
+   2.2.2 Heritage Items can be pictures.
    2.2.3 Heritage Items can be voice videos.
    2.2.4 Heritage Items can be text records.
    2.2.5 Heritage items`s media representations can exist in our platform.
