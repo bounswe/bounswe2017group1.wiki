@@ -3,9 +3,17 @@ Roughly outlined for further evaluation. **It is not the preferred style.**
 ##1.Functional
 ###1.1 Users
 
-   * 1.1.1 Users shall have a authentication procedure.
-   * 1.1.2 Users shall be able to create cultural heritage items.
-   * 1.1.3 Users shall be able to create annotations.
+   * 1.1.1 Guest Users
+      * 1.1.1.1 Guest users shall be able to search for heritage items.
+      * 1.1.1.2 Guest users shall be able to register and become a registered user.
+   * 1.1.2 Registered Users
+      * 1.1.2.1 Registered users shall be able to create cultural heritage items.
+      * 1.1.2.2 Registered users shall be able to create annotations.
+      * 1.1.2.3 Registered users shall be able to edit and delete the cultural heritage items and annotations that they have created.
+      * 1.1.2.4 Registered users shall be able to search for cultural heritage items.
+      * 1.1.2.5 Registered users shall be able to update their profile.
+		* 1.1.2.5.1 Registered users shall be able to change their password.
+		* 1.1.2.5.2 Registered users shall be able to change their email address.
 
 
 ### 1.2.Heritage Items
