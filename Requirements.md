@@ -24,14 +24,14 @@ Roughly outlined for further evaluation. **It is not the preferred style.**
 
 ### 1.3 Annotations
 
-   * 1.3.1 Users shall be able to add annotations.
-   * 1.3.2 Users shall be able to edit their own annotations.
+   * 1.3.1  A registered user shall be able to annotate cultural heritage item for elaboration, translation and meta information of that item.
+   * 1.3.2 A registered user shall be able to comment on an existing cultural heritage item for asking and answering questions.
    * 1.3.3 Annotations shall contain different media items.
       * 1.3.3.1 Annotations can contain text records.
          * 1.3.3.1.1 Text records can be in the form of URLs.
       * 1.3.3.2 Annotations can contain pictures.
          * 1.3.3.2.1 Pictures can exist in our platform.
-         * 1.3.3.2.2 Pictures can exist in other platforms if the user has permission to share
+         * 1.3.3.2.2 Pictures can exist in other platforms if the user has permission to share.
 
 ### 1.4 Design
 
