@@ -1,4 +1,3 @@
-Roughly outlined for further evaluation. **It is not the preferred style.**
 
 ##1.Functional
 ###1.1 Users
