@@ -27,7 +27,8 @@
       * 1.2.2.4 Heritage Items can be text records.
       * 1.2.2.5 Heritage items`s media representations can exist in our platform.
       * 1.2.2.6 Heritage items`s media representations can exist in other platforms if the user has permission to share.
-1.2.3 Heritage items shall have a search procedure
+   * 1.2.3 Heritage items shall have a search procedure
+
 
 ### 1.3 Annotations
 
@@ -54,3 +55,4 @@
 ### 2.3 Failure Management
 
    * 2.3.1 FURKAN SHALL DUZELTECEK
+
