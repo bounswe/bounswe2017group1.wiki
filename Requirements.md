@@ -43,7 +43,7 @@ Roughly outlined for further evaluation. **It is not the preferred style.**
 
 ### 1.4 Design
 
-#2. Non-Functional
+##2. Non-Functional
 ### 2.1 Annotation Model
    * 2.1.1 The W3C Web Annotation Data Model proposed recommendation shall used to annotate heritage items.
    * 2.1.2 Web annotation protocol (based on LDP) shall used to store annotations
