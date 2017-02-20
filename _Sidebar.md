@@ -1,6 +1,8 @@
 # Meetings
 * [Meeting 1 - 07.02.2017]
 (https://github.com/bounswe/bounswe2017group1/wiki/Meeting-1-Notes)
+* [Meeting 2 - 13.02.2017]
+(https://github.com/bounswe/bounswe2017group1/wiki/Meeting-2-Notes)
 
 # PreMeeting Notes
 * [Summary of the documentation] (https://github.com/bounswe/bounswe2017group1/wiki/Project-Description-Summary) 
