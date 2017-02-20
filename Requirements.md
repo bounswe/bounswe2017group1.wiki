@@ -25,8 +25,14 @@ Roughly outlined for further evaluation. **It is not the preferred style.**
 ### * ....
 
 ### 3. Annotations
-### * ...
-### * ..
+3.1 Users shall be able to add annotations.
+3.2 Users shall be able to edit their own annotations.
+3.3 Annotations shall contain different media items.
+   3.3.1 Annotations can contain text records.
+      3.3.1.1 Text records can be in the form of URLs.
+   3.3.2 Annotations can contain pictures.
+      3.3.2.1 Pictures can exist in our platform.
+      3.3.2.2 Pictures can exist in other platforms if the user has permission to share
 
 ### 3. Requirements of searching mechanism
 go to 2.3!
