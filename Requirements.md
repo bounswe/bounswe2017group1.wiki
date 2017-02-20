@@ -22,9 +22,7 @@ Roughly outlined for further evaluation. **It is not the preferred style.**
       * 1.2.2.6 Heritage items`s media representations can exist in other platforms if the user has permission to share.
 1.2.3 Heritage items shall have a search procedure
 
-
-
-### 1.3. Annotations
+### 1.3 Annotations
 
    * 1.3.1 Users shall be able to add annotations.
    * 1.3.2 Users shall be able to edit their own annotations.
@@ -35,6 +33,7 @@ Roughly outlined for further evaluation. **It is not the preferred style.**
          * 1.3.3.2.1 Pictures can exist in our platform.
          * 1.3.3.2.2 Pictures can exist in other platforms if the user has permission to share
 
+### 1.4 Design
 
 #2. Non-Functional
 ### 3. Requirements of searching mechanism
