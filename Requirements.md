@@ -1,24 +1,26 @@
 Roughly outlined for further evaluation. **It is not the preferred style.**
-###1.Users
 
-   * 1.1 Users shall have a authentication procedure.
-   * 1.2 Users shall be able to create cultural heritage items.
-   * 1.3 Users shall be able to create annotations.
+##1.Functional
+###1.1 Users
+
+   * 1.1.1 Users shall have a authentication procedure.
+   * 1.1.2 Users shall be able to create cultural heritage items.
+   * 1.1.3 Users shall be able to create annotations.
 
 
-### 2.Heritage Items
+### 1.2.Heritage Items
 
-   * 2.1 Heritage items shall have a description.
-      * 2.1.1 Heritage items shall have a title.
-      * 2.1.2 Heritage items shall have a description.
-   * 2.2 Heritage items shall support media representations.
-      * 2.2.1 Heritage items can be voice records.
-      * 2.2.2 Heritage Items can be pictures.
-      * 2.2.3 Heritage Items can be voice videos.
-      * 2.2.4 Heritage Items can be text records.
-      * 2.2.5 Heritage items`s media representations can exist in our platform.
-      * 2.2.6 Heritage items`s media representations can exist in other platforms if the user has permission to share.
-2.3 Heritage items shall have a search procedure
+   * 1.2.1 Heritage items shall have a description.
+      * 1.2.1.1 Heritage items shall have a title.
+      * 1.2.1.2 Heritage items shall have a description.
+   * 1.2.2 Heritage items shall support media representations.
+      * 1.2.2.1 Heritage items can be voice records.
+      * 1.2.2.2 Heritage Items can be pictures.
+      * 1.2.2.3 Heritage Items can be voice videos.
+      * 1.2.2.4 Heritage Items can be text records.
+      * 1.2.2.5 Heritage items`s media representations can exist in our platform.
+      * 1.2.2.6 Heritage items`s media representations can exist in other platforms if the user has permission to share.
+1.2.3 Heritage items shall have a search procedure
 
 ```
 ### * ....
