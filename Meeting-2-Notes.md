@@ -30,9 +30,9 @@
 * We decided to use Slack for more structed communication in the project announcements.
 
 #TODOs
-*Communication plan creation is assigned to Umutcan. **Deadline:** 20.02.2017 17:00
-*Each member will check the communication plan and add the missing informations. **Deadline:** 20.02.2017 23.59
-*Ceyhun will create an issue about the assignment of requirement subtopics **Deadline:** 17.02.2017 17:00
-*Ceyhun will create a Google Doc for us to use for requirements. **Deadline:** 17.02.2017 17:00
-*Each member will complete the requirement pages section according to their subtopics **Deadline:** 20.02.2017 17:00
-*Furkan will create a Slack group and each member will join the group Deadline 17.02.2017 17:00
+* Communication plan creation is assigned to Umutcan. **Deadline:** 20.02.2017 17:00
+* Each member will check the communication plan and add the missing informations. **Deadline:** 20.02.2017 23.59
+* Ceyhun will create an issue about the assignment of requirement subtopics **Deadline:** 17.02.2017 17:00
+* Ceyhun will create a Google Doc for us to use for requirements. **Deadline:** 17.02.2017 17:00
+* Each member will complete the requirement pages section according to their subtopics **Deadline:** 20.02.2017 17:00
+* Furkan will create a Slack group and each member will join the group Deadline 17.02.2017 17:00
