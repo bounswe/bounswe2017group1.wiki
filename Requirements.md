@@ -1,15 +1,36 @@
 Roughly outlined for further evaluation. **It is not the preferred style.**
+###1.Users
+```
+1.1 Users shall have a authentication procedure.
+1.2 Users shall be able to create cultural heritage items.
+1.3 Users shall be able to create annotations.
+```
 
-### 1. Requirements of adding a new heritage item**
+### 2.Heritage Items
+```
+2.1 Heritage items shall have a description.
+   2.1.1 Heritage items shall have a title.
+   2.1.2 Heritage items shall have a description.
+2.2 Heritage items shall support media representations.
+   2.2.1 Heritage items can be voice records.
+   2.2.2 Heritage Items can be voice pictures.
+   2.2.3 Heritage Items can be voice videos.
+   2.2.4 Heritage Items can be text records.
+   2.2.5 Heritage items`s media representations can exist in our platform.
+   2.2.6 Heritage items`s media representations can exist in other platforms if the user has permission to share.
+2.3 Heritage items shall have a search procedure
+
+```
 ### * ....
 ### * ....
 
-### 2. Requirements of annotations
+### 3. Annotations
 ### * ...
 ### * ..
 
 ### 3. Requirements of searching mechanism
+go to 2.3!
 
 ### 4. Requirements of APIs and Protocols
 
-### 5. Authantication Requirements 
+### 5. Authentication Requirements 
