@@ -55,6 +55,6 @@
 
 ### 2.3 Failure Management
 
-   * 2.3.1 There shall be periodical server backups.
+   * 2.3.1 The system shall give appropriate messages for possible errors.
 
 ### 2.4 Plug-in Requirements
