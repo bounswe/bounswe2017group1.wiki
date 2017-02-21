@@ -51,19 +51,26 @@
 ### 1.4 Design
 
 ##2. Non-Functional
+
 ### 2.1 Language
    * 2.1.1 Language of the web site shall be English.
    * 2.1.2 Language of annotations and heritage items can be in any language. 
+
 ### 2.2 Performance
    * 2.2.1 No search request should last longer than a second.
+
 ### 2.3 Failure Management
    * 2.3.1 System shall give appropriate messages for possible errors.
    * 2.3.2 System shall be recovered in less than an hour after a failure.
-### 2.4 Plug-in Requirements
+### 2.4 Portability
+   * 2.4.1 System should have web version.
+   * 2.4.2 System should have android version.
+      * 2.4.2.1 Android should be completely native.
+### 2.5 Protocols and Models
+   * 2.5.1 To annotate heritage items W3C Web Annotation Data Model proposed recommendation shall be used.
+      * 2.5.2 To store and retrieve annotations Web Annotation Protocol shall be used.   
+      * 2.5.3 JSON-LD should be used for annotation representation as described in the W3C documentation.
+### 2.6 Plug-in Requirements
+   * 2.6.1 Web browser plugin shall enable users to create and visualize annotations.
 
-### 2.1 Annotation Model
-   * 2.1.1 The W3C Web Annotation Data Model proposed recommendation shall used to annotate heritage items.
-   * 2.1.2 Web annotation protocol (based on LDP) shall used to store annotations
-   * 2.1.3 The World Wide Consortium (W3C) who works on all Web standards has introduced standards for representing annotations and their management.
-   * 2.1.4 JSON-LD should be used for annotation representation as described in the W3C documentation.
 
