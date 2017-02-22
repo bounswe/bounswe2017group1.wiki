@@ -34,6 +34,9 @@
       * 1.2.2.5 Heritage items`s media representations can exist in our platform.
       * 1.2.2.6 Heritage items`s media representations can exist in other platforms if the user has permission to share.
    * 1.2.3 Heritage items shall have a search procedure
+      * All users shall be able to search for cultural heritage items.
+      * Users shall be able to search using the heritage items' name, creator, location, date or semantic tags.
+      * Search results shall be sorted according to the specified filter.
 
 
 ### 1.3 Annotations
