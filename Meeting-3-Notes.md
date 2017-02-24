@@ -31,7 +31,6 @@
       * Ceyhun Uzunoğlu
       * Mehmet Sefa Balık
       * Umutcan Uvut
-      * Mehmet Gülşen
 
 * Project requirements are further discussed.
 * Decided on creating an up vote - down vote based crowdsource system for both annotations and heritage items.
