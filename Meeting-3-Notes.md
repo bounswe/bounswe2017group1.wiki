@@ -39,10 +39,18 @@
 * We scheduled next week`s meeting on 01.03.2017 and place TBA.
 
 #TODOs
-* Meeting Notes wiki. **Deadline:** 24.02.2017 23:59 **Assignee:** Hakan Sirin (me^^)
-* Creating different scenarios and open an issue about it. **Deadline:** 20.02.2017 23.59 **Assignee:** Umutcan Uvut
-* Creating issues for needed requirements changes/developments and work distribution after the feedback. **Deadline:** 24.02.2017 23:59 **Assignee:** Mehmet Gulsen
-* Assign yourself to one of requirement division that needs revision **Deadline:** 25.02.2017 11.59 **Assignees:** Requirements Group
-* Finishing Requirements part that you assigned yourself in the issue  **Deadline:** 26.02.2017 17:00 **Assignees:** Requirements Group
-* Assign yourself to one of mock-up scenarios **Deadline:** 24.02.2017 23.59 **Assignees:** Mock-up Group
-* Finishing Mock-up that you assigned yourself in the issue  **Deadline:** 26.02.2017 17:00 **Assignees:** Mock-up Group
+* Meeting Notes wiki. 
+   * **Deadline:** 24.02.2017 23:59 **Assignee:** Hakan Sirin (me^^)
+* Creating different scenarios and open an issue about it. 
+   * **Deadline:** 20.02.2017 23.59 **Assignee:** Umutcan Uvut
+* Creating issues for needed requirements changes/developments and work distribution after the feedback. 
+   * **Deadline:** 24.02.2017 23:59 **Assignee:** Mehmet Gulsen
+
+* Assign yourself to one of requirement division that needs revision 
+   * **Deadline:** 25.02.2017 11.59 **Assignees:** Requirements Group
+* Finishing Requirements part that you assigned yourself in the issue  
+   * **Deadline:** 26.02.2017 17:00 **Assignees:** Requirements Group
+* Assign yourself to one of mock-up scenarios 
+   * **Deadline:** 24.02.2017 23.59 **Assignees:** Mock-up Group
+* Finishing Mock-up that you assigned yourself in the issue  
+   * **Deadline:** 26.02.2017 17:00 **Assignees:** Mock-up Group
