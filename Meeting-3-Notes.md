@@ -20,6 +20,19 @@
 
 #Actions
 * We split the group 2 two sub-group to work on project description and design.
+   * Requirements Group
+      * Abdullah Furkan Ilısu
+      * Mehmet Gülşen
+      * Hakan Şirin
+   * Mock-up Group
+      * Taha Metin Bayi
+      * Erkan Karagöz
+      * Mustafa Feyzioğlu
+      * Ceyhun Uzunoğlu
+      * Mehmet Sefa Balık
+      * Umutcan Uvut
+      * Mehmet Gülşen
+
 * Project requirements are further discussed.
 * Decided on creating an up vote - down vote based crowdsource system for both annotations and heritage items.
 * Created on paper draft for mock-up.   
@@ -29,7 +42,8 @@
 #TODOs
 * Meeting Notes wiki. **Deadline:** 24.02.2017 23:59 **Assignee:** Hakan Sirin (me^^)
 * Creating different scenarios and open an issue about it. **Deadline:** 20.02.2017 23.59 **Assignee:** Umutcan Uvut
-* Ceyhun will create an issue about the assignment of requirement subtopics **Deadline:** 17.02.2017 17:00
-* Ceyhun will create a Google Doc for us to use for requirements. **Deadline:** 17.02.2017 17:00
-* Each member will complete the requirement pages section according to their subtopics **Deadline:** 20.02.2017 17:00
-* Furkan will create a Slack group and each member will join the group Deadline 17.02.2017 17:00
+* Creating issues for new requirements changes and work distribution after the feedback. **Deadline:** 24.02.2017 23:59 ** Assignee: ** Unknown
+* Assign yourself to one of requirement division that needs revision **Deadline:** 25.02.2017 11.59 **Assignees:** Requirements Group
+* Finishing Requirements part that you assigned yourself in the issue  **Deadline:** 26.02.2017 17:00 **Assignees:** Requirements Group
+* Assign yourself to one of mock-up scenarios **Deadline:** 24.02.2017 23.59 **Assignees:** Mock-up Group
+* Finishing Mock-up that you assigned yourself in the issue  **Deadline:** 26.02.2017 17:00 **Assignees:** Mock-up Group
