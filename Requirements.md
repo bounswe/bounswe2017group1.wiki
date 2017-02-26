@@ -67,7 +67,6 @@
          * 1.4.3.2.2 Pictures shall be able to exist in other platforms if the user has permission to share.
    * 1.4.4 Registered users shall be able to edit and/or delete their own comments.
 
-### 1.5 Design
 
 ##2. Non-Functional
 
@@ -94,12 +93,12 @@
 ### 2.6 Privacy
    * 2.6.1 User's informations(password, location etc.) shall not be shared with any other applications.
 
-### 2.6 Protocols and Models
-   * 2.6.1 To annotate heritage items W3C Web Annotation Data Model proposed recommendation shall be used.
-      * 2.6.2 To store and retrieve annotations Web Annotation Protocol shall be used.   
-      * 2.6.3 JSON-LD should be used for annotation representation as described in the W3C documentation.
+### 2.7 Protocols and Models
+   * 2.7.1 To annotate heritage items W3C Web Annotation Data Model proposed recommendation shall be used.
+      * 2.7.2 To store and retrieve annotations Web Annotation Protocol shall be used.   
+      * 2.7.3 JSON-LD should be used for annotation representation as described in the W3C documentation.
 
-### 2.7 Plug-in Requirements
-   * 2.7.1 Web browser plugin shall enable users to create and visualize annotations.
+### 2.8 Plug-in Requirements
+   * 2.8.1 Web browser plugin shall enable users to create and visualize annotations.
 
 
