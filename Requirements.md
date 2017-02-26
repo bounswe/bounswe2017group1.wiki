@@ -1,10 +1,12 @@
 #Glossary
    * 1 Cultural Heritage Item:
    * 2 Annotations:
+   * Semantig Tag:
+   * Meta Information:
    * 3 User:
       * 3.1 Guest user:
       * 3.2 Registered User:
-
+   * 4 Score: Difference between the number of up-votes and down-votes
 ##1.Functional
 ###1.1 Users
 
@@ -40,6 +42,7 @@
       * 1.2.3.1 All users shall be able to search for cultural heritage items.
       * 1.2.3.2 Users shall be able to search using the heritage items' name, creator, location, date or semantic tags.
       * 1.2.3.3 Search results shall be sorted according to the specified filter.
+   * 1.3.5 Each heritage item can be up-voted or down-voted by any registered user.
 
 
 ### 1.3 Annotations
@@ -53,6 +56,7 @@
          * 1.3.3.2.1 Pictures shall be able to exist in our platform.
          * 1.3.3.2.2 Pictures shall be able to exist in other platforms if the user has permission to share.
    * 1.3.4 A web browser plugin (Firefox) that enables users to create and visualize annotations for cultural heritage must be provided
+   * 1.3.5 Each annotation can be up-voted or down-voted by any registered user.
 
 ### 1.4 Comments
    * 1.4.1 Registered users shall be able to commit comments.
@@ -67,6 +71,24 @@
          * 1.4.3.2.2 Pictures shall be able to exist in other platforms if the user has permission to share.
    * 1.4.4 Registered users shall be able to edit and/or delete their own comments.
 
+### 1.5 Up-voting/Down-voting System
+   * 1.5.1 System should help low quality/wrong posts deleted in a crowd sourced manner.
+       * 1.5.1.1 Annotations that got more down-votes than the up-votes should be deleted from the heritage item if the situation remains the same for more than 24 hours.
+       * 1.5.1.2 Heritage items that got more down-votes than the up-votes should be removed from the site if the situation remains the same for more than 72 hours.
+   * 1.5.2 System should make high quality posts grow.
+       * 1.5.1.1 Heritage items that got relatively higher score will stay higher in the heritage item feed.
+       * 1.5.1.2 Annotations that got relatively higher score will stay higher in the annotation feed of the heritage item.
+
+### 1.6 Recommendation System
+   * 1.6.1 There is gonna be recommended heritage items for each heritage item for each user.
+      * 1.6.1.1 Recommended heritage items should be depended on the heritage item.
+         * 1.6.1.1.1 Heritage items with similar tags as the original heritage item shall be recommended.
+         * 1.6.1.1.2 Heritage items with similar annotation tags shall be recommended.
+      * 1.6.1.2 Recommended heritage items should be depended on user history.
+         * 1.6.1.2.1 Heritage items that has similar tags to the original heritage item and the previously up-voted heritage items`s tags shall be prioritized in the recommendation.
+   * 1.6.2 There is gonna be recommended heritage items for each user.
+      * 1.6.2.1 Heritage items that have similar tags to the previously up-voted heritage items by the user shall be recommended to the user, if it is not seen yet.
+      * 1.6.2.2 Heritage items that have similar tags to the previously down-voted heritage items by the user shall not be recommended to the user.
 
 ##2. Non-Functional
 
