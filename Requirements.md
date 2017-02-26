@@ -77,22 +77,29 @@
 
 ### 2.2 Performance
    * 2.2.1 No search request should last longer than a second.
+     * 2.2.1.1 The system shall respond to requests within 1 second.
 
-### 2.3 Failure Management
-   * 2.3.1 System shall give appropriate messages for possible errors.
-   * 2.3.2 System shall be recovered in less than an hour after a failure.
+### 2.3 Availability
+   * 2.3.1 The system shall be available to users 99% of the time.
+   * 2.3.2 In the event of a failure, the system shall be up within 2 hours. 
 
 ### 2.4 Portability
    * 2.4.1 The system shall have both Android application and Web version.
-     * 2.4.1.1 The users shall be able to enter the system from a smart phone, tablet or pc.
-   * 2.4.2 The Website should support most recent versions of Google Chrome, Mozilla Firefox, Opera, Internet Explorer, Safari browsers.
+   * 2.4.2 The users shall be able to enter the system from a smart phone, tablet or pc.
+   * 2.4.3 The Website should support most recent versions of Google Chrome, Mozilla Firefox, Opera, Internet Explorer, Safari browsers.
 
-### 2.5 Protocols and Models
-   * 2.5.1 To annotate heritage items W3C Web Annotation Data Model proposed recommendation shall be used.
-      * 2.5.2 To store and retrieve annotations Web Annotation Protocol shall be used.   
-      * 2.5.3 JSON-LD should be used for annotation representation as described in the W3C documentation.
+### 2.5 Security
+   * 2.5.1 All passwords stored in the database must be encrypted.
 
-### 2.6 Plug-in Requirements
-   * 2.6.1 Web browser plugin shall enable users to create and visualize annotations.
+### 2.6 Privacy
+   * 2.6.1 User's informations(password, location etc.) shall not be shared with any other applications.
+
+### 2.6 Protocols and Models
+   * 2.6.1 To annotate heritage items W3C Web Annotation Data Model proposed recommendation shall be used.
+      * 2.6.2 To store and retrieve annotations Web Annotation Protocol shall be used.   
+      * 2.6.3 JSON-LD should be used for annotation representation as described in the W3C documentation.
+
+### 2.7 Plug-in Requirements
+   * 2.7.1 Web browser plugin shall enable users to create and visualize annotations.
 
 
