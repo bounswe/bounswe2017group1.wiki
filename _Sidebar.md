@@ -13,6 +13,7 @@
 * [API Research] (https://github.com/bounswe/bounswe2017group1/wiki/API-Research)
 * [Requirements] (https://github.com/bounswe/bounswe2017group1/wiki/Requirements)
 * [Communication Plan] (https://github.com/bounswe/bounswe2017group1/wiki/Communication-Table)
+* [Mockups] (https://github.com/bounswe/bounswe2017group1/wiki/Mockups)
 
 # Members
 * [Hakan Şirin (Communicator)](https://github.com/bounswe/bounswe2017group1/wiki/Hakan-Sirin)
