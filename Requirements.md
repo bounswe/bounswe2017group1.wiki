@@ -54,7 +54,20 @@
          * 1.3.3.2.2 Pictures shall be able to exist in other platforms if the user has permission to share.
    * 1.3.4 A web browser plugin (Firefox) that enables users to create and visualize annotations for cultural heritage must be provided
 
-### 1.4 Design
+### 1.4 Comments
+   * 1.4.1 Registered users shall be able to commit comments.
+       * 1.4.1.1 Registered users shall comment on cultural heritage items.
+       * 1.4.1.2 Registered users shall comment on other comments.
+   * 1.4.2 All users shall be able to read comments.
+   * 1.4.3 Comments shall support different media items.
+       * 1.4.3.1 Comments shall support text records.
+         * 1.4.3.1.1 Text records shall support URLs.
+       * 1.4.3.2 Comments shall support pictures.
+         * 1.4.3.2.1 Pictures shall be able to exist in our platform.
+         * 1.4.3.2.2 Pictures shall be able to exist in other platforms if the user has permission to share.
+   * 1.4.4 Registered users shall be able to edit and/or delete their own comments.
+
+### 1.5 Design
 
 ##2. Non-Functional
 
