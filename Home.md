@@ -1,6 +1,10 @@
-Welcome to the bounswe2017group1 wiki!
+# **Welcome to Cmpe352 Group-1 wiki**
 
-# Members
+We are young talents from Boğaziçi University, taking Cmpe352&Cmpe451 courses that require us to make this great project about "Cultural Heritage". 
+
+In this project, we will develop a software that gather cultural heritage data by using crowd-sourcing technique and present all acquired data to humanity generously.
+
+# **Who we are?**
 * [Hakan Şirin (Communicator)](https://github.com/bounswe/bounswe2017group1/wiki/Hakan-Sirin)
 * [Abdullah Furkan Ilısu](https://github.com/bounswe/bounswe2017group1/wiki/Abdullah-Furkan-Il%C4%B1su)
 * [Taha Metin Bayi](https://github.com/bounswe/bounswe2017group1/wiki/Taha-Metin-Bayi)
@@ -10,3 +14,21 @@ Welcome to the bounswe2017group1 wiki!
 * [Mehmet Sefa Balık](https://github.com/bounswe/bounswe2017group1/wiki/Mehmet-Sefa-Bal%C4%B1k)
 * [Umutcan Uvut](https://github.com/bounswe/bounswe2017group1/wiki/Umutcan-Uvut)
 * [Mehmet Gülşen](https://github.com/bounswe/bounswe2017group1/wiki/Mehmet-G%C3%BCl%C5%9Fen)
+
+# **What we are doing?**
+# Meetings
+* [Meeting 1 - 07.02.2017]
+(https://github.com/bounswe/bounswe2017group1/wiki/Meeting-1-Notes)
+* [Meeting 2 - 13.02.2017]
+(https://github.com/bounswe/bounswe2017group1/wiki/Meeting-2-Notes)
+* [Meeting 3 - 22.02.2017]
+(https://github.com/bounswe/bounswe2017group1/wiki/Meeting-3-Notes)
+
+# PreMeeting Notes
+* [Summary of the documentation] (https://github.com/bounswe/bounswe2017group1/wiki/Project-Description-Summary) 
+
+# Assignments
+* [API Research] (https://github.com/bounswe/bounswe2017group1/wiki/API-Research)
+* [Requirements] (https://github.com/bounswe/bounswe2017group1/wiki/Requirements)
+* [Communication Plan] (https://github.com/bounswe/bounswe2017group1/wiki/Communication-Table)
+
