@@ -1,7 +1,7 @@
 #Glossary
    * 1 Cultural Heritage Item:
    * 2 Annotations:
-   * Semantig Tag:
+   * Tag:
    * Meta Information:
    * 3 User:
       * 3.1 Guest user:
