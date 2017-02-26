@@ -83,9 +83,9 @@
    * 2.3.2 System shall be recovered in less than an hour after a failure.
 
 ### 2.4 Portability
-   * 2.4.1 System should have web version.
-   * 2.4.2 System should have android version.
-      * 2.4.2.1 Android should be completely native.
+   * 2.4.1 The system shall have both Android application and Web version.
+     * 2.4.1.1 The users shall be able to enter the system from a smart phone, tablet or pc.
+   * 2.4.2 The Website should support most recent versions of Google Chrome, Mozilla Firefox, Opera, Internet Explorer, Safari browsers.
 
 ### 2.5 Protocols and Models
    * 2.5.1 To annotate heritage items W3C Web Annotation Data Model proposed recommendation shall be used.
