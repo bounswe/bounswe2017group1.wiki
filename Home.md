@@ -1,1 +1,12 @@
 Welcome to the bounswe2017group1 wiki!
+
+# Members
+* [Hakan Şirin (Communicator)](https://github.com/bounswe/bounswe2017group1/wiki/Hakan-Sirin)
+* [Abdullah Furkan Ilısu](https://github.com/bounswe/bounswe2017group1/wiki/Abdullah-Furkan-Il%C4%B1su)
+* [Taha Metin Bayi](https://github.com/bounswe/bounswe2017group1/wiki/Taha-Metin-Bayi)
+* [Erkan Karagöz](https://github.com/bounswe/bounswe2017group1/wiki/Erkan-Karagöz)
+* [Mustafa Feyzioğlu](https://github.com/bounswe/bounswe2017group1/wiki/Mustafa-Feyzio%C4%9Flu)
+* [Ceyhun Uzunoğlu](https://github.com/bounswe/bounswe2017group1/wiki/Ceyhun-Uzuno%C4%9Flu)
+* [Mehmet Sefa Balık](https://github.com/bounswe/bounswe2017group1/wiki/Mehmet-Sefa-Bal%C4%B1k)
+* [Umutcan Uvut](https://github.com/bounswe/bounswe2017group1/wiki/Umutcan-Uvut)
+* [Mehmet Gülşen](https://github.com/bounswe/bounswe2017group1/wiki/Mehmet-G%C3%BCl%C5%9Fen)
