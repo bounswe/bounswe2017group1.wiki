@@ -28,12 +28,12 @@
       * 1.2.1.1 Heritage items shall have a title.
       * 1.2.1.2 Heritage items shall have a description.
    * 1.2.2 Heritage items shall support media representations.
-      * 1.2.2.1 Heritage items can be voice records.
-      * 1.2.2.2 Heritage Items can be pictures.
-      * 1.2.2.3 Heritage Items can be voice videos.
-      * 1.2.2.4 Heritage Items can be text records.
-      * 1.2.2.5 Heritage items`s media representations can exist in our platform.
-      * 1.2.2.6 Heritage items`s media representations can exist in other platforms if the user has permission to share.
+      * 1.2.2.1 The system shall support voice records.
+      * 1.2.2.2 The system shall support pictures.
+      * 1.2.2.3 The system shall support voice videos.
+      * 1.2.2.4 The system shall support text records.
+      * 1.2.2.5 Heritage items`s media representations shall be able to exist in our platform.
+      * 1.2.2.6 Heritage items`s media representations shall be able to exist in other platforms if the user has permission to share.
    * 1.2.3 Heritage items shall have a search procedure
       * 1.2.3.1 All users shall be able to search for cultural heritage items.
       * 1.2.3.2 Users shall be able to search using the heritage items' name, creator, location, date or semantic tags.
@@ -45,11 +45,11 @@
    * 1.3.1  A registered user shall be able to annotate cultural heritage item for elaboration, translation and meta information of that item.
    * 1.3.2 A registered user shall be able to comment on an existing cultural heritage item for asking and answering questions.
    * 1.3.3 Annotations shall contain different media items.
-      * 1.3.3.1 Annotations can contain text records.
-         * 1.3.3.1.1 Text records can be in the form of URLs.
-      * 1.3.3.2 Annotations can contain pictures.
-         * 1.3.3.2.1 Pictures can exist in our platform.
-         * 1.3.3.2.2 Pictures can exist in other platforms if the user has permission to share.
+      * 1.3.3.1 Annotations shall support text records.
+         * 1.3.3.1.1 Text records shall support URLs.
+      * 1.3.3.2 Annotations shall support pictures.
+         * 1.3.3.2.1 Pictures shall be able to exist in our platform.
+         * 1.3.3.2.2 Pictures shall be able to exist in other platforms if the user has permission to share.
    * 1.3.4 A web browser plugin (Firefox) that enables users to create and visualize annotations for cultural heritage must be provided
 
 ### 1.4 Design
@@ -58,7 +58,7 @@
 
 ### 2.1 Language
    * 2.1.1 Language of the web site shall be English.
-   * 2.1.2 Language of annotations and heritage items can be in any language. 
+   * 2.1.2 Language of annotations and heritage items shall be in any language. 
 
 ### 2.2 Performance
    * 2.2.1 No search request should last longer than a second.
