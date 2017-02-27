@@ -1,5 +1,4 @@
 # **Web Mockups**
 
-
-![](http://www.fotos-hochladen.net/view/mockup1ylxcdazh7g.png)
+![](http://img5.fotos-hochladen.net/uploads/mockup1ylxcdazh7g.png)
 # **Mobile Mockups**
