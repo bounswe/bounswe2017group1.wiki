@@ -56,7 +56,7 @@
    * **Deadline:** 26.02.2017 17:00 **Assignees:** Requirements Group
 
 * Assign yourself to one of mock-up scenarios 
-   * **Deadline:** 24.02.2017 23.59 **Assignees:** Mock-up Group
+   * **Deadline:** 27.02.2017 23:59 **Assignees:** Mock-up Group
 
 * Finishing Mock-up that you assigned yourself in the issue  
-   * **Deadline:** 26.02.2017 17:00 **Assignees:** Mock-up Group
+   * **Deadline:** 28.02.2017 11:00 **Assignees:** Mock-up Group
