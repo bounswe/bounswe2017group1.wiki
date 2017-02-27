@@ -1,7 +1,3 @@
 # **Web Mockups**
-![](https://www.dropbox.com/s/f348z48coqyucmw/Mock-Up%201.png?dl=0)
-
-![](https://drive.google.com/open?id=0B2XfiKSdU4WdRmRDZVNOaVJ2eTA)
-
-
+![](http://www.fotos-hochladen.net/remove/202a8881b99d888e5a6e1838976aeb3c)
 # **Mobile Mockups**
