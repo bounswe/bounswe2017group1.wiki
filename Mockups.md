@@ -1,3 +1,5 @@
 # **Web Mockups**
-![]([url=http://www.fotos-hochladen.net][img]http://img5.fotos-hochladen.net/uploads/mockup1ylxcdazh7g.png[/img][/url])
+
+![]([URL=http://www.directupload.net/file/d/4645/khb4nnz3_png.htm][IMG]http://fs5.directupload.net/images/170227/temp/khb4nnz3.png[/IMG][/URL])
+
 # **Mobile Mockups**
