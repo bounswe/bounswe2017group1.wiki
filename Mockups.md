@@ -1,5 +1,5 @@
 # **Web Mockups**
+![](https://www.dropbox.com/s/f348z48coqyucmw/Mock-Up%201.png?dl=0)
 
-![](/Users/ErkanKaragoz/Desktop/Mock-Ups/Mock-Up 1.png)
 
 # **Mobile Mockups**
