@@ -17,5 +17,5 @@
 ## When you start the App
 ![](http://i66.tinypic.com/1zxuxee.png)
 ![](http://i64.tinypic.com/nn001d.png)
-When you click on the Slider
+When you click on the Navigation drawer
 ![](http://i64.tinypic.com/2ywbo09.png)
