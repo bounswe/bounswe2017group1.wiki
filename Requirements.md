@@ -1,11 +1,11 @@
 #Glossary
-   * 1 Cultural Heritage Item:
-   * 2 Annotations:
-   * Tag:
-   * Meta Information:
+   * 1 Cultural Heritage Item: A multimedia or text item that somehow connected to culture and heritage.
+   * 2 Annotations: Any further info regarding an any cultural heritage item as elaboration, translation, meta in- formation, question, and answer.
+   * Tag: #(hashtag) predefined words that helps categorize and search heritage items and searches.
+   * Meta Information: Informations that defines the cultural heritage item as title, geo-tag tag, creator and so forth. 
    * 3 User:
-      * 3.1 Guest user:
-      * 3.2 Registered User:
+      * 3.1 Guest user: Any user that visits the web-site without any registration who can view but not edit any heritage items and annotations.
+      * 3.2 Registered User: Users that passed the log-in process and can edit or create annotation and heritage items in addition to guest user privileges.
    * 4 Score: Difference between the number of up-votes and down-votes
 ##1.Functional
 ###1.1 Users
