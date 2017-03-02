@@ -1,17 +1,5 @@
 # **Web Mockups**
 
-registered
-https://docs.google.com/uc?export=download&id=0B5I2UKZBgd3wVjlJcTBqVHhPY0E
-
-unregistered
-https://docs.google.com/uc?export=download&id=0B5I2UKZBgd3wRUhjUW9hM2hfWGM
-
-detail
-https://docs.google.com/uc?export=download&id=0B5I2UKZBgd3wRTd2SWVta1VvRDQ
-
-add
-https://docs.google.com/uc?export=download&id=0B5I2UKZBgd3wODFBTEdrSzNweTQ
-
 ## Home - Unregistered User
 ![](https://docs.google.com/uc?export=download&id=0B5I2UKZBgd3wRUhjUW9hM2hfWGM)
 
