@@ -15,6 +15,7 @@
 * [Communication Plan] (https://github.com/bounswe/bounswe2017group1/wiki/Communication-Table)
 * [Mockups] (https://github.com/bounswe/bounswe2017group1/wiki/Mockups)
 * [User Stories] (https://github.com/bounswe/bounswe2017group1/wiki/User-Stories)
+* [Use Case Diagram] (https://github.com/bounswe/bounswe2017group1/wiki/Use-Case-Diagram)
 
 # Members
 * [Hakan Şirin (Communicator)](https://github.com/bounswe/bounswe2017group1/wiki/Hakan-Sirin)
