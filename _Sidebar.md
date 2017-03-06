@@ -14,7 +14,7 @@
 * [Requirements] (https://github.com/bounswe/bounswe2017group1/wiki/Requirements)
 * [Communication Plan] (https://github.com/bounswe/bounswe2017group1/wiki/Communication-Table)
 * [Mockups] (https://github.com/bounswe/bounswe2017group1/wiki/Mockups)
-* [User Stories] (https://github.com/bounswe/bounswe2017group1/wiki/User-Stories)
+* [Use Cases] (https://github.com/bounswe/bounswe2017group1/wiki/Use-Cases)
 * [Use Case Diagram] (https://github.com/bounswe/bounswe2017group1/wiki/Use-Case-Diagram)
 
 # Members
