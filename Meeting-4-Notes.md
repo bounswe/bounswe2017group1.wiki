@@ -22,7 +22,7 @@
 
 #Actions
 * Project requirements are re-discussed based on the feedbacks we have taken.
-* Decided on scheduling a customer meetin.
+* Decided on scheduling a customer meeting.
 * Use case diagram explained briefly to all group members by Erkan.
 * Brainstorming has been made about our first mock-ups. Further improvements are discussed. 
 * User stories are discussed.
