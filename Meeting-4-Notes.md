@@ -33,8 +33,8 @@
 * Meeting Notes wiki. 
    * **Deadline:** 06.03.2017 23:59 **Assignee:** Umutcan.
 
-* Creating user stories for further assignment.
-   * **Deadline:** 06.02.2017 23.59 **Assignee:** Ceyhun, Mustafa, Mehmet, Taha Metin, Furkan.
+* Creating user stories for further assignments.
+   * **Deadline:** 06.03.2017 23.59 **Assignee:** Ceyhun, Mustafa, Mehmet, Taha Metin, Furkan.
 
 * Creating the use case diagram. 
-   * **Deadline:** 06.02.2017 23:59 **Assignee:** Hakan, Erkan, Sefa.
+   * **Deadline:** 06.03.2017 23:59 **Assignee:** Hakan, Erkan, Sefa.
