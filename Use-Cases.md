@@ -15,7 +15,7 @@
     * System takes the information and processes it.
 * Post-conditions:
     * The item is created.
-    * If the process is successfull, the user is directed to the item page.
+    * If the process is successful, the user is directed to the item page.
 
 ## Use Case 2: Guest Basic Search
 * Actors: Unregistered User
