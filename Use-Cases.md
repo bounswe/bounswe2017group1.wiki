@@ -29,3 +29,16 @@
 * Post-conditions:
     * If there is a result, it is shown in result page in a list.
     * When unregistered user wants to click to a result. Sign-up page appears and system tells guest that only registered users can open a result.
+
+## Use Case 3: Registered User Basic Search
+* Actors: Registered User
+* Purpose: Searching a query
+* Pre-conditions:
+    * User must logged in to system.
+* Action Items:
+    * User types the query on search bar.
+    * User clicks Search button.
+    * System returns with a result page.
+* Post-conditions:
+    * If there is a result, it is shown in result page in a list.
+    * When user clicks to a result he/she is directed to the page he/she wants.
