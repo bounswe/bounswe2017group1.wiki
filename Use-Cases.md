@@ -16,3 +16,16 @@
 * Post-conditions:
     * The item is created.
     * If the process is successfull, the user is directed to the item page.
+
+## Use Case 2: Guest Basic Search
+* Actors: Unregistered User
+* Purpose: Searching a query
+* Pre-conditions: None
+* Action Items:
+    * Unregistered user opens the website.
+    * Unregistered user types the query on search bar.
+    * Unregistered user clicks Search button.
+    * System returns with a result page.
+* Post-conditions:
+    * If there is a result, it is shown in result page in a list.
+    * When unregistered user wants to click to a result. Sign-up page appears and system tells guest that only registered users can open a result.
