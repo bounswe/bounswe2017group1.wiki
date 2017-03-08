@@ -42,3 +42,38 @@
 * Post-conditions:
     * If there is a result, it is shown in result page in a list.
     * When user clicks to a result he/she is directed to the page he/she wants.
+
+## Use Case 4: Sign up.
+* Actors: Unregistered User
+* Purpose: Signing up to system.
+* Pre-conditions:
+    * User must be unregistered to system. 
+    * User's email address should not be in the database that keep registered users accounts.
+    * User must give an e-mail address and password.
+* Action Items:
+    * Users clicks "Sign Up" button.
+    * Sign up page is shown.
+    * User should fill the signing up form that includes name, surname, email, unique username and password spaces.
+    * User clicks "Send" button after filling the sign-up form.
+    * System takes the information and processes it.
+    * An activation e-mail will be sent to the given e-mail address.
+* Post-conditions:
+    * The account for this user will be created.
+    * User should verify his account by clicking the confirmation link in the email, sent by system.
+* Constraints:
+    * Given password must be at least 8 characters, at most 15 characters.
+
+## Use Case 5: Sign In.
+* Actors: Registered User
+* Purpose: Signing in to system.
+* Pre-conditions:
+    * User must have a verified account.
+* Action Items:
+    * User clicks "Sign In" button.
+    * Sign in page is shown.
+    * User should enter username/email and password.
+    * User clicks "Log-in" button.
+    * System takes the information and processes it.
+* Post-conditions:
+    * User should sign in to system.
+    * System should direct the user to the homepage.
