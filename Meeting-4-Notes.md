@@ -37,4 +37,7 @@
    * **Deadline:** 06.03.2017 23.59 **Assignee:** Ceyhun, Mustafa, Mehmet, Taha Metin, Furkan.
 
 * Creating the use case diagram. 
-   * **Deadline:** 06.03.2017 23:59 **Assignee:** Hakan, Erkan, Sefa.
+   * **Deadline:** 06.03.2017 23:59 **Assignee:** Hakan, Erkan.
+
+* Revision of the Mock-ups after the Customer Meeting.
+   * **Deadline:** 06.03.2017 23:59 **Assignee:** Mehmet Sefa.
