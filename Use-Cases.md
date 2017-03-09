@@ -63,3 +63,13 @@
 * Postconditions:
     * User should sign in to system.
     * System should direct the user to the homepage.
+
+## Use Case 5: Rating
+* Actors: Registered User
+* Purpose: Rating a cultural heritage item to show people how this item is satisfactory.
+* Preconditions:
+    * System shall provide the rating system.
+* Action Items:
+    * User enters a cultural heritage item page.
+    * User clicks "Upvote" or "Downvote" button.
+* Postconditions: None.
