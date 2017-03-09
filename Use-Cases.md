@@ -86,3 +86,15 @@
 * Postconditions:
     * If the new information is valid, system updates the profile page with the given information.
     * If the new information is invalid, system warn the user about the invalid information and doesn’t update.
+
+## Use Case 7: Share a Heritage Item
+* Actors: Registered User
+* Purpose: Share a heritage item on social platforms for everyone's knowledge.
+* Preconditions:
+    * User must be logged in.
+* Action Items:
+    * User goes to page where heritage item is.
+    * User clicks the one of the "Share" buttons such as Twitter, Facebook,etc
+    * System creates an url for the item and connects the API of the platform chosen.
+* Postconditions: None.
+    
