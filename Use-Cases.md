@@ -1,35 +1,6 @@
 # USE CASES
 
-## Use Case 1: Creating a Heritage Item
-* Actors: Registered User
-* Purpose: Creating a cultural heritage item.
-* Preconditions:
-    * User must be logged in.
-* Action Items:
-    * Users clicks "Create Item" button.
-    * Heritage item creation page is shown.
-    * User types a title for the heritage item.
-    * User types the relevant information on their respective areas.
-    * User uploads the multimedia items if there are any.
-    * User clicks "Save changes" button.
-    * System takes the information and processes it.
-* Postconditions:
-    * The item is created.
-    * If the process is successful, the user is directed to the item page.
-
-## Use Case 2: Search
-* Actors: Registered and Unregistered User
-* Purpose: Searching a query
-* Preconditions: None
-* Action Items:
-    * User opens the website.
-    * User types the query on search bar.
-    * User clicks "Search" button or "Enter" key.
-    * System returns with a result page.
-* Postconditions:
-    * If there is a result, it is shown in result page in a list.
-
-## Use Case 3: Register
+## Use Case 1: Register
 * Actors: Unregistered User
 * Purpose: Signing up to system.
 * Preconditions:
@@ -49,7 +20,7 @@
 * Constraints:
     * Given password must be at least 8 characters, at most 15 characters.
 
-## Use Case 4: Login
+## Use Case 2: Login
 * Actors: Registered User
 * Purpose: Signing in to system.
 * Preconditions:
@@ -63,6 +34,35 @@
 * Postconditions:
     * User should sign in to system.
     * System should direct the user to the homepage.
+
+## Use Case 3: Creating a Heritage Item
+* Actors: Registered User
+* Purpose: Creating a cultural heritage item.
+* Preconditions:
+    * User must be logged in.
+* Action Items:
+    * Users clicks "Create Item" button.
+    * Heritage item creation page is shown.
+    * User types a title for the heritage item.
+    * User types the relevant information on their respective areas.
+    * User uploads the multimedia items if there are any.
+    * User clicks "Save changes" button.
+    * System takes the information and processes it.
+* Postconditions:
+    * The item is created.
+    * If the process is successful, the user is directed to the item page.
+
+## Use Case 4: Search
+* Actors: Registered and Unregistered User
+* Purpose: Searching a query
+* Preconditions: None
+* Action Items:
+    * User opens the website.
+    * User types the query on search bar.
+    * User clicks "Search" button or "Enter" key.
+    * System returns with a result page.
+* Postconditions:
+    * If there is a result, it is shown in result page in a list.
 
 ## Use Case 5: Rating
 * Actors: Registered User
