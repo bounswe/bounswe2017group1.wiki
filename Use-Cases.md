@@ -94,7 +94,21 @@
     * User must be logged in.
 * Action Items:
     * User goes to page where heritage item is.
-    * User clicks the one of the "Share" buttons such as Twitter, Facebook,etc
-    * System creates an url for the item and connects the API of the platform chosen.
+    * User clicks the one of the "Share" buttons such as Twitter, Facebook,etc.
+    * System creates an Url for the item and connects the API of the platform chosen.
 * Postconditions: None.
+
+## Use Case 8: Make an Annotation
+* Actors: Registered User
+* Purpose: Making an annotation to an existing heritage item.
+* Preconditions:
+    * User must be logged in.
+* Action Items:
+    * User opens heritage item page that user wants to make an annotation.
+    * User clicks "Annotate" button.
+    * User marks a certain point on the image.
+    * User adds text to annotate.
+    * User clicks "Save" button.
+* Postconditions: 
+    * System updates heritage item page with new annotations.
     
