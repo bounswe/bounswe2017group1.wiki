@@ -29,7 +29,7 @@
 * Postconditions:
     * If there is a result, it is shown in result page in a list.
 
-## Use Case 3: Sign up
+## Use Case 3: Register
 * Actors: Unregistered User
 * Purpose: Signing up to system.
 * Preconditions:
@@ -49,7 +49,7 @@
 * Constraints:
     * Given password must be at least 8 characters, at most 15 characters.
 
-## Use Case 4: Sign In
+## Use Case 4: Login
 * Actors: Registered User
 * Purpose: Signing in to system.
 * Preconditions:
