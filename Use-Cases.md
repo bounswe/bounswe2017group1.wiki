@@ -73,3 +73,16 @@
     * User enters a cultural heritage item page.
     * User clicks "Upvote" or "Downvote" button.
 * Postconditions: None.
+
+## Use Case 6: Edit Profile
+* Actors: Registered User
+* Purpose: User to change his/her profile information.
+* Preconditions:
+    * User must have a registered account.
+* Action Items:
+    * Registered user clicks on "Profile Page" button.
+    * Registered user clicks on "Edit" button.
+    * Registered user changes any informations and clicks "Update" button.
+* Postconditions:
+    * If the new information is valid, system updates the profile page with the given information.
+    * If the new information is invalid, system warn the user about the invalid information and doesn’t update.
