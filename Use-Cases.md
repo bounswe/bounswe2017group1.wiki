@@ -3,7 +3,7 @@
 ## Use Case 1: Creating a Heritage Item
 * Actors: Registered User
 * Purpose: Creating a cultural heritage item.
-* Pre-conditions:
+* Preconditions:
     * User must be logged in.
 * Action Items:
     * Users clicks "Create Item" button.
@@ -13,40 +13,26 @@
     * User uploads the multimedia items if there are any.
     * User clicks "Save changes" button.
     * System takes the information and processes it.
-* Post-conditions:
+* Postconditions:
     * The item is created.
     * If the process is successful, the user is directed to the item page.
 
-## Use Case 2: Guest Basic Search
-* Actors: Unregistered User
+## Use Case 2: Search
+* Actors: Registered and Unregistered User
 * Purpose: Searching a query
-* Pre-conditions: None
+* Preconditions: None
 * Action Items:
-    * Unregistered user opens the website.
-    * Unregistered user types the query on search bar.
-    * Unregistered user clicks Search button.
-    * System returns with a result page.
-* Post-conditions:
-    * If there is a result, it is shown in result page in a list.
-    * When unregistered user wants to click to a result. Sign-up page appears and system tells guest that only registered users can open a result.
-
-## Use Case 3: Registered User Basic Search
-* Actors: Registered User
-* Purpose: Searching a query
-* Pre-conditions:
-    * User must logged in to system.
-* Action Items:
+    * User opens the website.
     * User types the query on search bar.
-    * User clicks Search button.
+    * User clicks "Search" button or "Enter" key.
     * System returns with a result page.
-* Post-conditions:
+* Postconditions:
     * If there is a result, it is shown in result page in a list.
-    * When user clicks to a result he/she is directed to the page he/she wants.
 
-## Use Case 4: Sign up.
+## Use Case 3: Sign up
 * Actors: Unregistered User
 * Purpose: Signing up to system.
-* Pre-conditions:
+* Preconditions:
     * User must be unregistered to system. 
     * User's email address should not be in the database that keep registered users accounts.
     * User must give an e-mail address and password.
@@ -63,10 +49,10 @@
 * Constraints:
     * Given password must be at least 8 characters, at most 15 characters.
 
-## Use Case 5: Sign In.
+## Use Case 4: Sign In
 * Actors: Registered User
 * Purpose: Signing in to system.
-* Pre-conditions:
+* Preconditions:
     * User must have a verified account.
 * Action Items:
     * User clicks "Sign In" button.
@@ -74,6 +60,6 @@
     * User should enter username/email and password.
     * User clicks "Log-in" button.
     * System takes the information and processes it.
-* Post-conditions:
+* Postconditions:
     * User should sign in to system.
     * System should direct the user to the homepage.
