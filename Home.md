@@ -32,3 +32,5 @@ In this project, we will develop a software that gather cultural heritage data b
 * [Communication Plan] (https://github.com/bounswe/bounswe2017group1/wiki/Communication-Table)
 * [Mockups] (https://github.com/bounswe/bounswe2017group1/wiki/Mockups)
 * [Use Cases] (https://github.com/bounswe/bounswe2017group1/wiki/Use-Cases)
+* [Use Case Diagram] (https://github.com/bounswe/bounswe2017group1/wiki/Use-Case-Diagram)
+* [Class Diagram] (https://github.com/bounswe/bounswe2017group1/wiki/Class-Diagram)
