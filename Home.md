@@ -23,6 +23,8 @@ In this project, we will develop a software that gather cultural heritage data b
 (https://github.com/bounswe/bounswe2017group1/wiki/Meeting-2-Notes)
 * [Meeting 3 - 22.02.2017]
 (https://github.com/bounswe/bounswe2017group1/wiki/Meeting-3-Notes)
+* [Meeting 4 - 01.03.2017]
+(https://github.com/bounswe/bounswe2017group1/wiki/Meeting-4-Notes)
 
 # PreMeeting Notes
 * [Summary of the documentation] (https://github.com/bounswe/bounswe2017group1/wiki/Project-Description-Summary) 
