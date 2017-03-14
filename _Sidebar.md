@@ -23,7 +23,7 @@
 
 # Diagrams
 * [Class Diagram] (https://github.com/bounswe/bounswe2017group1/wiki/Class-Diagram)
-* [Sequence Diagrams] (https://github.com/bounswe/bounswe2017group1/wiki/Sequence-Diagram)
+* [Sequence Diagrams] (https://github.com/bounswe/bounswe2017group1/wiki/Sequence-Diagrams)
 
 # Members
 * [Hakan Şirin (Communicator)](https://github.com/bounswe/bounswe2017group1/wiki/Hakan-Sirin)
