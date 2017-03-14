@@ -7,7 +7,7 @@
 (https://github.com/bounswe/bounswe2017group1/wiki/Meeting-3-Notes)
 * [Meeting 4 - 01.03.2017]
 (https://github.com/bounswe/bounswe2017group1/wiki/Meeting-4-Notes)
-* [Meeting 5 - 08.03.2017
+* [Meeting 5 - 08.03.2017]
 (https://github.com/bounswe/bounswe2017group1/wiki/Meeting-5-Notes)
 
 # PreMeeting Notes
