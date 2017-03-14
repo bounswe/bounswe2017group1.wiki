@@ -42,7 +42,7 @@
    * **Deadline:** 11.03.2017 23:59 **Assignee:** Erkan.
 
 * Completion of the sequance diagram.
-   * **Deadline:** 13.03.2017 23:59 **Assignee:** All group members.
+   * **Deadline:** 13.03.2017 23:59 **Assignee:** Erkan, Mustafa, Taha, Furkan.
 
 * Finalization of the Use Case diagrams.
    * **Deadline:** 13.03.2017 23:59 **Assignee:** Mehmet.
