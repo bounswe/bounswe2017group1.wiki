@@ -1,14 +1,15 @@
-#Glossary
-   * 1 Cultural Heritage Item: A multimedia or text item that somehow connected to culture and heritage.
+# Glossary
+   * 1 Cultural Heritage Item: An item with description that somehow connected to culture and heritage.
    * 2 Annotations: Any further info regarding an any cultural heritage item as elaboration, translation, meta in- formation, question, and answer.
-   * Tag: #(hashtag) predefined words that helps categorize and search heritage items and searches.
+   * Tag: predefined words that helps categorize and search heritage items and searches.
    * Meta Information: Informations that defines the cultural heritage item as title, geo-tag tag, creator and so forth. 
    * 3 User:
-      * 3.1 Guest user: Any user that visits the web-site without any registration who can view but not edit any heritage items and annotations.
-      * 3.2 Registered User: Users that passed the log-in process and can edit or create annotation and heritage items in addition to guest user privileges.
-   * 4 Score: Difference between the number of up-votes and down-votes
-##1.Functional
-###1.1 Users
+      * 3.1 Guest user: Any user that visits the web-site without any registration who can view but not edit any heritage items ,annotations and comments.
+      * 3.2 Registered User: Users that passed the log-in process and can edit or create annotation and heritage items and commends in addition to guest user privileges.
+   * 4 Score: Difference between the number of up-votes and down-votes of a heritage item.
+
+## 1.Functional
+### 1.1 Users
 
    * 1.1.1 Guest Users
       * 1.1.1.1 Guest users shall be able to search for heritage items.
@@ -24,10 +25,12 @@
       * 1.1.2.5 Registered users shall be able to update their profile.
           * 1.1.2.5.1 Registered users shall be able to change their password.
           * 1.1.2.5.2 Registered users shall be able to change their email address.
-
+      * 1.1.2.6 Registered users shall be log in with their username and password.
+      * 1.1.2.7 Registered users can comment to heritage items.
+      * 1.1.2.8 Registered users can comment to previous comments.
+      * 1.1.2.9 Registered users can edit the annotations, heritage items and comments they own.
 
 ### 1.2.Heritage Items
-
    * 1.2.1 Heritage items shall have a description.
       * 1.2.1.1 Heritage items shall have a title.
       * 1.2.1.2 Heritage items shall have a description.
@@ -42,21 +45,17 @@
       * 1.2.3.1 All users shall be able to search for cultural heritage items.
       * 1.2.3.2 Users shall be able to search using the heritage items' name, creator, location, date or semantic tags.
       * 1.2.3.3 Search results shall be sorted according to the specified filter.
+          * 1.2.3.3.1 Specified filter can be creation date, score, or further specifications in 1.2.3.2
    * 1.3.5 Each heritage item can be up-voted or down-voted by any registered user.
+   
 
 
 ### 1.3 Annotations
 
    * 1.3.1  A registered user shall be able to annotate cultural heritage item for elaboration, translation and meta information of that item.
    * 1.3.2 A registered user shall be able to comment on an existing cultural heritage item for asking and answering questions.
-   * 1.3.3 Annotations shall contain different media items.
-      * 1.3.3.1 Annotations shall support text records.
-         * 1.3.3.1.1 Text records shall support URLs.
-      * 1.3.3.2 Annotations shall support pictures.
-         * 1.3.3.2.1 Pictures shall be able to exist in our platform.
-         * 1.3.3.2.2 Pictures shall be able to exist in other platforms if the user has permission to share.
+   * 1.3.3 Annotations can be in text format on any type of heritage item.
    * 1.3.4 A web browser plugin (Firefox) that enables users to create and visualize annotations for cultural heritage must be provided
-   * 1.3.5 Each annotation can be up-voted or down-voted by any registered user.
 
 ### 1.4 Comments
    * 1.4.1 Registered users shall be able to commit comments.
@@ -66,29 +65,25 @@
    * 1.4.3 Comments shall support different media items.
        * 1.4.3.1 Comments shall support text records.
          * 1.4.3.1.1 Text records shall support URLs.
-       * 1.4.3.2 Comments shall support pictures.
-         * 1.4.3.2.1 Pictures shall be able to exist in our platform.
-         * 1.4.3.2.2 Pictures shall be able to exist in other platforms if the user has permission to share.
    * 1.4.4 Registered users shall be able to edit and/or delete their own comments.
 
 ### 1.5 Up-voting/Down-voting System
-   * 1.5.1 System should help low quality/wrong posts deleted in a crowd sourced manner.
-       * 1.5.1.1 Annotations that got more down-votes than the up-votes should be deleted from the heritage item if the situation remains the same for more than 24 hours.
-       * 1.5.1.2 Heritage items that got more down-votes than the up-votes should be removed from the site if the situation remains the same for more than 72 hours.
-   * 1.5.2 System should make high quality posts grow.
-       * 1.5.1.1 Heritage items that got relatively higher score will stay higher in the heritage item feed.
-       * 1.5.1.2 Annotations that got relatively higher score will stay higher in the annotation feed of the heritage item.
+   * 1.5.1 Each heritage items can be up-voted by only registered users.
+   * 1.5.2 Each heritage items can be up-voted by only registered users only once.
 
-### 1.6 Recommendation System
-   * 1.6.1 There is gonna be recommended heritage items for each heritage item for each user.
-      * 1.6.1.1 Recommended heritage items should be depended on the heritage item.
-         * 1.6.1.1.1 Heritage items with similar tags as the original heritage item shall be recommended.
-         * 1.6.1.1.2 Heritage items with similar annotation tags shall be recommended.
-      * 1.6.1.2 Recommended heritage items should be depended on user history.
-         * 1.6.1.2.1 Heritage items that has similar tags to the original heritage item and the previously up-voted heritage items`s tags shall be prioritized in the recommendation.
-   * 1.6.2 There is gonna be recommended heritage items for each user.
+### 1.6 Recommendation System and Popular Post Feed
+   There is gonna be 3 type of system offered suggestions for users
+   * 1.6.1 There is gonna be popular heritage items which is same for every users.
+      * 1.6.1.1 Heritage items are gonna be ordered by the creation date.
+      * 1.6.1.2 Heritage items that have bigger score than a threshold will be picked.
+         * 1.6.1.2.1 Threshold will be defined dynamically depending on the number of daily voting activity letting certain number of Heritage items pass the threshold for a day.
+   * 1.6.2 There is gonna be recommended heritage items for each registered user.
       * 1.6.2.1 Heritage items that have similar tags to the previously up-voted heritage items by the user shall be recommended to the user, if it is not seen yet.
       * 1.6.2.2 Heritage items that have similar tags to the previously down-voted heritage items by the user shall not be recommended to the user.
+   * 1.6.3 There is gonna be system recommended heritage items specific to the heritage item registered user is displaying.
+       * 1.6.3.1 The recommendations will be consist of similar heritage items to the currently displaying heritage item.
+       * 1.6.3.2 The recommendation will be consist of heritage items with tags like previously up-voted heritage items` tags.
+
 
 ##2. Non-Functional
 
