@@ -1,12 +1,12 @@
 # Glossary
    * 1 Cultural Heritage Item: An item with description that somehow connected to culture and heritage.
    * 2 Annotations: Any further info regarding an any cultural heritage item as elaboration, translation, meta in- formation, question, and answer.
-   * Tag: predefined words that helps categorize and search heritage items and searches.
-   * Meta Information: Informations that defines the cultural heritage item as title, geo-tag tag, creator and so forth. 
-   * 3 User:
-      * 3.1 Guest user: Any user that visits the web-site without any registration who can view but not edit any heritage items ,annotations and comments.
-      * 3.2 Registered User: Users that passed the log-in process and can edit or create annotation and heritage items and commends in addition to guest user privileges.
-   * 4 Score: Difference between the number of up-votes and down-votes of a heritage item.
+   * 3 Tag: predefined words that helps categorize and search heritage items and searches.
+   * 4 Meta Information: Informations that defines the cultural heritage item as title, geo-tag tag, creator and so forth. 
+   * 5 User:
+      * 5.1 Guest user: Any user that visits the web-site without any registration who can view but not edit any heritage items ,annotations and comments.
+      * 5.2 Registered User: Users that passed the log-in process and can edit or create annotation and heritage items and commends in addition to guest user privileges.
+   * 6 Score: Difference between the number of up-votes and down-votes of a heritage item.
 
 ## 1.Functional
 ### 1.1 Users
@@ -32,22 +32,24 @@
 
 ### 1.2.Heritage Items
    * 1.2.1 Heritage items shall have a description.
-      * 1.2.1.1 Heritage items shall have a title.
-      * 1.2.1.2 Heritage items shall have a description.
-   * 1.2.2 Heritage items shall support media representations.
-      * 1.2.2.1 The system shall support voice records.
-      * 1.2.2.2 The system shall support pictures.
-      * 1.2.2.3 The system shall support voice videos.
-      * 1.2.2.4 The system shall support text records.
-      * 1.2.2.5 Heritage items`s media representations shall be able to exist in our platform.
-      * 1.2.2.6 Heritage items`s media representations shall be able to exist in other platforms if the user has permission to share.
-   * 1.2.3 Heritage items shall have a search procedure
-      * 1.2.3.1 All users shall be able to search for cultural heritage items.
-      * 1.2.3.2 Users shall be able to search using the heritage items' name, creator, location, date or semantic tags.
-      * 1.2.3.3 Search results shall be sorted according to the specified filter.
-          * 1.2.3.3.1 Specified filter can be creation date, score, or further specifications in 1.2.3.2
-   * 1.3.5 Each heritage item can be up-voted or down-voted by any registered user.
-   
+   * 1.2.2 Heritage items shall have meta information.
+       * 1.2.2.1 Heritage items shall have creation date.
+       * 1.2.2.2 Heritage items shall have a title.
+       * 1.2.2.3 Heritage items can have geo-tag.
+       * 1.2.2.4 Heritage items can have semantic tags.
+   * 1.2.3 Heritage items shall support media representations.
+      * 1.2.3.1 The system shall support voice records.
+      * 1.2.3.2 The system shall support pictures.
+      * 1.2.3.3 The system shall support voice videos.
+      * 1.2.3.4 The system shall support text records.
+      * 1.2.3.5 Heritage items`s media representations shall be able to exist in our platform.
+      * 1.2.3.6 Heritage items`s media representations shall be able to exist in other platforms if the user has permission to share.
+   * 1.2.4 Heritage items shall have a search procedure
+      * 1.2.4.1 All users shall be able to search for cultural heritage items.
+      * 1.2.4.2 Users shall be able to search using the heritage items' name, creator, location, date or semantic tags.
+      * 1.2.4.3 Search results shall be sorted according to the specified filter.
+          * 1.2.4.3.1 Specified filter can be creation date, score, or further specifications in 1.2.3.2
+   * 1.2.5 Each heritage item can be up-voted or down-voted by any registered user.
 
 
 ### 1.3 Annotations
@@ -85,7 +87,7 @@
        * 1.6.3.2 The recommendation will be consist of heritage items with tags like previously up-voted heritage items` tags.
 
 
-##2. Non-Functional
+## 2. Non-Functional
 
 ### 2.1 Language
    * 2.1.1 Language of the web site shall be English.
@@ -112,8 +114,8 @@
 
 ### 2.7 Protocols and Models
    * 2.7.1 To annotate heritage items W3C Web Annotation Data Model proposed recommendation shall be used.
-      * 2.7.2 To store and retrieve annotations Web Annotation Protocol shall be used.   
-      * 2.7.3 JSON-LD should be used for annotation representation as described in the W3C documentation.
+   * 2.7.2 To store and retrieve annotations Web Annotation Protocol shall be used.   
+   * 2.7.3 JSON-LD should be used for annotation representation as described in the W3C documentation.
 
 ### 2.8 Plug-in Requirements
    * 2.8.1 Web browser plugin shall enable users to create and visualize annotations.
