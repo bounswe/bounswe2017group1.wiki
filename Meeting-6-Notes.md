@@ -27,19 +27,19 @@
 #TODOs
 
 * Meeting Notes wiki. 
-   * **Assignee:** Mehmet **Deadline:** 21.03.2017 23:59 
+   * **Assignee:** Mehmet **Deadline:** 21.03.2017 11:00
 
 * Creating the issues.
    * **Assignee:** Sefa.
 
 * Project Plan - Gant Chart.
-   * **Assignee:** Erkan **Deadline:** 21.03.2017 23:59 
+   * **Assignee:** Erkan **Deadline:** 21.03.2017 11:00
 
 * Milestone Defining
-   * **Deadline:** 21.03.2017 23:59 
+   * **Deadline:** 21.03.2017 11:00
 
 * Implementation Tasks
    * **Assignee:** Taha, Mustafa, Furkan, Ceyhun, Sefa. **Deadline:** 19.03.2017 23:59 
 
 * Design Tasks
-   * **Assignee:** Umutcan. **Deadline:** 21.03.2017 23:59
+   * **Assignee:** Umutcan. **Deadline:** 21.03.2017 11:00
