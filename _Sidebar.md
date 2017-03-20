@@ -1,29 +1,24 @@
 # Meetings
-* [Meeting 1 - 07.02.2017]
-(https://github.com/bounswe/bounswe2017group1/wiki/Meeting-1-Notes)
-* [Meeting 2 - 13.02.2017]
-(https://github.com/bounswe/bounswe2017group1/wiki/Meeting-2-Notes)
-* [Meeting 3 - 22.02.2017]
-(https://github.com/bounswe/bounswe2017group1/wiki/Meeting-3-Notes)
-* [Meeting 4 - 01.03.2017]
-(https://github.com/bounswe/bounswe2017group1/wiki/Meeting-4-Notes)
-* [Meeting 5 - 08.03.2017]
-(https://github.com/bounswe/bounswe2017group1/wiki/Meeting-5-Notes)
+* [Meeting 1 - 07.02.2017](https://github.com/bounswe/bounswe2017group1/wiki/Meeting-1-Notes)
+* [Meeting 2 - 13.02.2017](https://github.com/bounswe/bounswe2017group1/wiki/Meeting-2-Notes)
+* [Meeting 3 - 22.02.2017](https://github.com/bounswe/bounswe2017group1/wiki/Meeting-3-Notes)
+* [Meeting 4 - 01.03.2017](https://github.com/bounswe/bounswe2017group1/wiki/Meeting-4-Notes)
+* [Meeting 5 - 08.03.2017](https://github.com/bounswe/bounswe2017group1/wiki/Meeting-5-Notes)
 
 # PreMeeting Notes
-* [Summary of the documentation] (https://github.com/bounswe/bounswe2017group1/wiki/Project-Description-Summary) 
+* [Summary of the documentation](https://github.com/bounswe/bounswe2017group1/wiki/Project-Description-Summary) 
 
 # Assignments
-* [API Research] (https://github.com/bounswe/bounswe2017group1/wiki/API-Research)
-* [Requirements] (https://github.com/bounswe/bounswe2017group1/wiki/Requirements)
-* [Communication Plan] (https://github.com/bounswe/bounswe2017group1/wiki/Communication-Table)
-* [Mockups] (https://github.com/bounswe/bounswe2017group1/wiki/Mockups)
-* [Use Cases] (https://github.com/bounswe/bounswe2017group1/wiki/Use-Cases)
-* [Use Case Diagram] (https://github.com/bounswe/bounswe2017group1/wiki/Use-Case-Diagram)
+* [API Research](https://github.com/bounswe/bounswe2017group1/wiki/API-Research)
+* [Requirements](https://github.com/bounswe/bounswe2017group1/wiki/Requirements)
+* [Communication Plan](https://github.com/bounswe/bounswe2017group1/wiki/Communication-Table)
+* [Mockups](https://github.com/bounswe/bounswe2017group1/wiki/Mockups)
+* [Use Cases](https://github.com/bounswe/bounswe2017group1/wiki/Use-Cases)
+* [Use Case Diagram](https://github.com/bounswe/bounswe2017group1/wiki/Use-Case-Diagram)
 
 # Diagrams
-* [Class Diagram] (https://github.com/bounswe/bounswe2017group1/wiki/Class-Diagram)
-* [Sequence Diagrams] (https://github.com/bounswe/bounswe2017group1/wiki/Sequence-Diagrams)
+* [Class Diagram](https://github.com/bounswe/bounswe2017group1/wiki/Class-Diagram)
+* [Sequence Diagrams](https://github.com/bounswe/bounswe2017group1/wiki/Sequence-Diagrams)
 
 # Members
 * [Hakan Şirin (Communicator)](https://github.com/bounswe/bounswe2017group1/wiki/Hakan-Sirin)
