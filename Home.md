@@ -17,20 +17,16 @@ In this project, we will develop a software that gather cultural heritage data b
 
 # **What we are doing?**
 # Meetings
-* [Meeting 1 - 07.02.2017]
-(https://github.com/bounswe/bounswe2017group1/wiki/Meeting-1-Notes)
-* [Meeting 2 - 13.02.2017]
-(https://github.com/bounswe/bounswe2017group1/wiki/Meeting-2-Notes)
-* [Meeting 3 - 22.02.2017]
-(https://github.com/bounswe/bounswe2017group1/wiki/Meeting-3-Notes)
-* [Meeting 4 - 01.03.2017]
-(https://github.com/bounswe/bounswe2017group1/wiki/Meeting-4-Notes)
+* [Meeting 1 - 07.02.2017](https://github.com/bounswe/bounswe2017group1/wiki/Meeting-1-Notes)
+* [Meeting 2 - 13.02.2017](https://github.com/bounswe/bounswe2017group1/wiki/Meeting-2-Notes)
+* [Meeting 3 - 22.02.2017](https://github.com/bounswe/bounswe2017group1/wiki/Meeting-3-Notes)
+* [Meeting 4 - 01.03.2017](https://github.com/bounswe/bounswe2017group1/wiki/Meeting-4-Notes)
 
 # Assignments
-* [API Research] (https://github.com/bounswe/bounswe2017group1/wiki/API-Research)
-* [Requirements] (https://github.com/bounswe/bounswe2017group1/wiki/Requirements)
-* [Communication Plan] (https://github.com/bounswe/bounswe2017group1/wiki/Communication-Table)
-* [Mockups] (https://github.com/bounswe/bounswe2017group1/wiki/Mockups)
-* [Use Cases] (https://github.com/bounswe/bounswe2017group1/wiki/Use-Cases)
-* [Use Case Diagram] (https://github.com/bounswe/bounswe2017group1/wiki/Use-Case-Diagram)
-* [Class Diagram] (https://github.com/bounswe/bounswe2017group1/wiki/Class-Diagram)
+* [API Research](https://github.com/bounswe/bounswe2017group1/wiki/API-Research)
+* [Requirements](https://github.com/bounswe/bounswe2017group1/wiki/Requirements)
+* [Communication Plan](https://github.com/bounswe/bounswe2017group1/wiki/Communication-Table)
+* [Mockups](https://github.com/bounswe/bounswe2017group1/wiki/Mockups)
+* [Use Cases](https://github.com/bounswe/bounswe2017group1/wiki/Use-Cases)
+* [Use Case Diagram](https://github.com/bounswe/bounswe2017group1/wiki/Use-Case-Diagram)
+* [Class Diagram](https://github.com/bounswe/bounswe2017group1/wiki/Class-Diagram)
