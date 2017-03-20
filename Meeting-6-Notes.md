@@ -20,7 +20,7 @@
 * Brainstorming has been made about the tasks.
 * Some milestone examples are examined.
 * We have decided to finish this week's assignment step by step.
-    * We decided to first finish up creating the implementation and design tasks with respect to the requirements. 
+    * We decided to first finish up creating the implementation and design tasks with respect to the [requirements](https://github.com/bounswe/bounswe2017group1/wiki/Requirements). 
     * After the tasks are ready, the milestones will be created accordingly.
     * Finally, the project plan chart will be created.
 
