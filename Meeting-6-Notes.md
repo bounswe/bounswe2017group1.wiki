@@ -1,5 +1,5 @@
 **Location:** Kuzey Study  
-**Date/Time:** 08.03.2017 / 17:00
+**Date/Time:** 15.03.2017 / 17:00
 
 #Attendies
 * Erkan Karagöz
