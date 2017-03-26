@@ -3,7 +3,7 @@
 Actor: Registered User
 
 Goal: Add a new annotation
-![](https://github.com/bounswe/bounswe2017group1/blob/master/CreateAnnotation.png)
+![](https://github.com/bounswe/bounswe2017group1/blob/master/CreateAnnotation3.png)
 
 
 ![](https://github.com/bounswe/bounswe2017group1/blob/master/CreateAnnotation2.jpeg)
