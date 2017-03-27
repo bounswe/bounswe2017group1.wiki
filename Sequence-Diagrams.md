@@ -3,8 +3,8 @@
 Actor: Registered User
 
 Goal: Add a new annotation
-![](https://github.com/bounswe/bounswe2017group1/blob/master/CreateAnnotation3.png)
 
+![](https://github.com/bounswe/bounswe2017group1/blob/master/CreateAnnotation3.png)
 
 ![](https://github.com/bounswe/bounswe2017group1/blob/master/CreateAnnotation2.jpeg)
 
@@ -12,6 +12,6 @@ Goal: Add a new annotation
 
 Actor: Registered User
 
-Goal: Add a new comment
+Goal: Add comment to an heritage item
 
-![](https://cloud.githubusercontent.com/assets/17744226/23880932/90b135ec-085f-11e7-8af0-7816f000f42f.jpg)
+![](https://github.com/bounswe/bounswe2017group1/blob/master/Add%20comment%20to%20an%20heritage%20item(1).png)
