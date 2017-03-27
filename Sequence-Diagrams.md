@@ -6,9 +6,15 @@ Goal: Add a new annotation
 
 ![](https://github.com/bounswe/bounswe2017group1/blob/master/CreateAnnotation3.png)
 
+# Sequence Diagram 2
+
+Actor: Registered User 
+
+Goal: Display annotation
+
 ![](https://github.com/bounswe/bounswe2017group1/blob/master/CreateAnnotation2.jpeg)
 
-# Sequence Diagram 2
+# Sequence Diagram 3
 
 Actor: Registered User
 
