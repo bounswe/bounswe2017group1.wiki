@@ -16,6 +16,7 @@
 * [Communication Plan](https://github.com/bounswe/bounswe2017group1/wiki/Communication-Table)
 * [Mockups](https://github.com/bounswe/bounswe2017group1/wiki/Mockups)
 * [Use Cases](https://github.com/bounswe/bounswe2017group1/wiki/Use-Cases)
+* [Project Plan](https://github.com/bounswe/bounswe2017group1/wiki/Project-Plan)
 * [Use Case Diagram](https://github.com/bounswe/bounswe2017group1/wiki/Use-Case-Diagram)
 
 # Diagrams
