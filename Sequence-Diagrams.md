@@ -18,6 +18,14 @@ Goal: Display annotation
 
 Actor: Registered User
 
+Goal: Create an heritage item
+
+![]()
+
+# Sequence Diagram 4
+
+Actor: Registered User
+
 Goal: Add comment to an heritage item
 
 ![](https://github.com/bounswe/bounswe2017group1/blob/master/Add%20comment%20to%20an%20heritage%20item(1).png)
