@@ -20,7 +20,7 @@ Actor: Registered User
 
 Goal: Create an heritage item
 
-![]()
+![](https://github.com/bounswe/bounswe2017group1/blob/master/CreateHeritageItem.png)
 
 # Sequence Diagram 4
 
