@@ -1,6 +1,7 @@
+
 Audience | Purpose | Method |Place | Delivery Frequency 
 ------------ | ------------- | ------------ | ------------- | ------------- | -------------
-All Group Members | Weekly review of the project, Assignment distributions | Meeting | ETA Lounge | Weekly
+All Group Members | Weekly review of the project, Assignment distributions | Meeting | ETA Lounge | Every Wednesday
 All Group Members | General details, Meeting Time Announcements | Whatsapp | | When Needed
 All Group Members | Task Specific Discussions | Slack | | When Needed
 Customer and Group Members | Review of the completed steps, Discussion about the next ones | Meeting | TBD | Weekly
