@@ -48,7 +48,7 @@
       * 1.2.4.1 All users shall be able to search for cultural heritage items.
       * 1.2.4.2 Users shall be able to search using the heritage items' name, creator, location, date or semantic tags.
       * 1.2.4.3 Search results shall be sorted according to the specified filter.
-          * 1.2.4.3.1 Specified filter can be creation date, score, or further specifications in 1.2.3.2
+          * 1.2.4.3.1 Specified filter can be creation date, score, or further specifications in 1.2.4.2
    * 1.2.5 Each heritage item can be up-voted or down-voted by any registered user.
 
 
@@ -64,10 +64,7 @@
        * 1.4.1.1 Registered users shall comment on cultural heritage items.
        * 1.4.1.2 Registered users shall comment on other comments.
    * 1.4.2 All users shall be able to read comments.
-   * 1.4.3 Comments shall support different media items.
-       * 1.4.3.1 Comments shall support text records.
-         * 1.4.3.1.1 Text records shall support URLs.
-   * 1.4.4 Registered users shall be able to edit and/or delete their own comments.
+   * 1.4.3 Registered users shall be able to edit and/or delete their own comments.
 
 ### 1.5 Up-voting/Down-voting System
    * 1.5.1 Each heritage items can be up-voted by only registered users.
