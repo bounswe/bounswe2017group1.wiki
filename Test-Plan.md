@@ -88,7 +88,7 @@ Step | Description | Test Data | Expected Result | Actual Result | Status | Note
 
 Step | Description | Test Data | Expected Result | Actual Result | Status | Notes
 --- | --- | --- | --- | --- | --- | ---
-1 | User enters the heritage item's page. | --- | Heritage item (Fener Rum Patrikhanesi - Balat) is displayed  | --- | --- | ---
+1 | User enters the heritage item's page. | ID of "Fener Rum Patrikhanesi - Balat" | Heritage item (Fener Rum Patrikhanesi - Balat) is displayed  | --- | --- | ---
 2 | User clicks "Create Annotation" button. | --- | Heritage item's picture is displayed  | --- | --- | ---
 3 | User clicks anywhere on the heritage item's picture. | --- | A textbox that pops up and overlays on top of your main webpage.   | --- | --- | ---
 4 | User enters a content. | "Ortodoks kilisesinin başpiskoposluğu. İstanbul’da Fener semtindeki Aya Yorgi kilisesinde bulunduğu için Türkiye’de Fener Rum Patrikhanesi adıyla anılmaktadır.Birinci Constantinus’un (306-337) Roma İmparatorluğunun başkentini Roma’dan Bizans’a taşıması ve şehre Konstantinopolis (İstanbul) adını vermesiyle buradaki kilise başpiskoposluk mevkiine yükseldi." | --- | --- | --- | ---
@@ -143,3 +143,29 @@ Step | Description | Test Data | Expected Result | Actual Result | Status | Note
 
 #### Postcondition(s)
 * The comment will be visible for all users.
+
+
+# Test Case 6
+
+**Title:** Editing a comment
+
+**Description:" Editing your own comment.
+
+**Related Requirements:** Requirement 1.4.3
+
+#### Precondition(s)
+* User must be logged in.
+* The comment that a user wants to edit must belong to that user.
+
+#### Steps
+
+
+Step | Description | Test Data | Expected Result | Actual Result | Status | Notes
+--- | --- | --- | --- | --- | --- | ---
+1 | User goes to the page of the heritage item that the comment is on | URL | Page of the relevant heritage item. | --- | --- | ---
+2 | User clicks on the edit button on the comment | Edit button | A textbox appears | --- | --- | ---
+3 | User types in the new comment | "This comment is edited for testing." | --- | --- | ---
+4 | User clicks on the save button | Save button | Success message | --- | --- | ---
+
+#### Postcondition(s)
+* The edited comment is visible for all users.
