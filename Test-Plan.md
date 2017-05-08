@@ -59,3 +59,39 @@ Step | Description | Test Data | Expected Result | Actual Result | Status | Note
 1 | User enters the main page. | --- | Main page is displayed and recommended heritage items that have similar tags to the previously up-voted heritage items by the user are shown. | --- | --- | ---
 ### Postcondition(s)
 * Popular heritage items should be seen by users.
+
+# Test Case ID : TC_Create_Anno
+ 
+**Reference to Requirement :** 1.1.2.2
+
+**Module Name :** Heritage Item
+
+**Case Priority :** High
+
+**Case Title :** Create Annotation
+
+**Test Case Design By:** Mustafa Feyzioğlu
+
+**Test Case Design Date:** 08.05.2017
+
+**Test Executed By:**  
+
+**Test Execution Date:** 
+
+### Precondition(s)
+
+* Users must be logged in.
+* Heritage item (Fener Rum Patrikhanesi - Balat) exists in the system
+
+### Steps
+
+
+Step | Description | Test Data | Expected Result | Actual Result | Status | Notes
+--- | --- | --- | --- | --- | --- | ---
+1 | User enters the heritage item's page. | --- | Heritage item (Fener Rum Patrikhanesi - Balat) is displayed  | --- | --- | ---
+2 | User clicks "Create Annotation" button. | --- | Heritage item's picture is displayed  | --- | --- | ---
+3 | User clicks anywhere on the heritage item's picture. | --- | A textbox that pops up and overlays on top of your main webpage.   | --- | --- | ---
+4 | User enters a content. | "Ortodoks kilisesinin başpiskoposluğu. İstanbul’da Fener semtindeki Aya Yorgi kilisesinde bulunduğu için Türkiye’de Fener Rum Patrikhanesi adıyla anılmaktadır.Birinci Constantinus’un (306-337) Roma İmparatorluğunun başkentini Roma’dan Bizans’a taşıması ve şehre Konstantinopolis (İstanbul) adını vermesiyle buradaki kilise başpiskoposluk mevkiine yükseldi." | --- | --- | --- | ---
+5 | User submits annotation. | --- | New annotation is added on the heritage item by the system. | --- | --- | ---
+### Postcondition(s)
+* Annotation is able to seen when the cursor is on the place where annotation is pinned on the picture
