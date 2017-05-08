@@ -25,7 +25,7 @@
 
 Step | Description | Test Data | Expected Result | Actual Result | Status | Notes
 --- | --- | --- | --- | --- | --- | ---
-1 | User enters the main page. | --- | Main page is displayed and popular heritage items that have bigger score and ordered by creation date are shown. | --- | --- | ---
+1 | User enters the main page. | URL | Main page is displayed and popular heritage items that have bigger score and ordered by creation date are shown. | --- | --- | ---
 ### Postcondition(s)
 * Popular heritage items should be seen by users.
 
@@ -56,7 +56,7 @@ Step | Description | Test Data | Expected Result | Actual Result | Status | Note
 
 Step | Description | Test Data | Expected Result | Actual Result | Status | Notes
 --- | --- | --- | --- | --- | --- | ---
-1 | User enters the main page. | --- | Main page is displayed and recommended heritage items that have similar tags to the previously up-voted heritage items by the user are shown. | --- | --- | ---
+1 | User enters the main page. | URL | Main page is displayed and recommended heritage items that have similar tags to the previously up-voted heritage items by the user are shown. | --- | --- | ---
 ### Postcondition(s)
 * Popular heritage items should be seen by users.
 
