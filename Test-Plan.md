@@ -85,13 +85,19 @@ Step | Description | Test Data | Expected Result | Actual Result | Status | Note
 * Annotation is able to seen when the cursor is on the place where annotation is pinned on the picture
 
 
-# Test Case 4
-
-**Title:** Comment on a Heritage Item
-
-**Description:** Adding a comment on a existing heritage item.
+# Test Case ID: TC_CMT_ON_HRT
 
 **Related Requirements:** Requirement 1.1.2.7
+
+**Case Title:** Comment on a Heritage Item
+
+**Test Case Designed by:** Mehmet Gülşen
+
+**Test Case Design Date:** 08.05.2017
+
+**Test Executed By:**
+
+**Test Execution Date:**
 
 #### Precondition(s):
 * User must be logged in.
@@ -108,13 +114,19 @@ Step | Description | Test Data | Expected Result | Actual Result | Status | Note
 #### Postcondition(s)
 * The comment will be visible for all users.
 
-# Test Case 5
-
-**Title:** Commenting on Another Comment
-
-**Description:** Making a comment on an existing comment
+# Test Case ID: TC_CMT_ON_CMT
 
 **Related Requirements:** Requirement 1.1.2.8
+
+**Case Title:** Making a comment on another comment
+
+**Test Case Designed by:** Mehmet Gülşen
+
+**Test Case Design Date:** 08.05.2017
+
+**Test Executed By:**
+
+**Test Execution Date:**
 
 #### Precondition(s)
 * User must be logged in.
@@ -133,13 +145,19 @@ Step | Description | Test Data | Expected Result | Actual Result | Status | Note
 * The comment will be visible for all users.
 
 
-# Test Case 6
-
-**Title:** Editing a comment
-
-**Description:" Editing your own comment.
+# Test Case ID: TC_EDIT_CMT
 
 **Related Requirements:** Requirement 1.4.3
+
+**Case Title:** Edit a comment
+
+**Test Case Designed by:** Mehmet Gülşen
+
+**Test Case Design Date:** 08.05.2017
+
+**Test Executed By:**
+
+**Test Execution Date:**
 
 #### Precondition(s)
 * User must be logged in.
