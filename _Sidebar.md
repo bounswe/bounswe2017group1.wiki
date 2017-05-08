@@ -19,6 +19,7 @@
 * [Use Cases](https://github.com/bounswe/bounswe2017group1/wiki/Use-Cases)
 * [Project Plan](https://github.com/bounswe/bounswe2017group1/wiki/Project-Plan)
 * [Use Case Diagram](https://github.com/bounswe/bounswe2017group1/wiki/Use-Case-Diagram)
+* [Test Plan] ()
 
 # Diagrams
 * [Class Diagram](https://github.com/bounswe/bounswe2017group1/wiki/Class-Diagram)
