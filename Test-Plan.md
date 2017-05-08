@@ -95,3 +95,27 @@ Step | Description | Test Data | Expected Result | Actual Result | Status | Note
 5 | User submits annotation. | --- | New annotation is added on the heritage item by the system. | --- | --- | ---
 ### Postcondition(s)
 * Annotation is able to seen when the cursor is on the place where annotation is pinned on the picture
+
+
+# Test Case 4
+
+**Title:** Comment on a Heritage Item
+
+**Description:** Adding a comment on a existing heritage item.
+
+**Related Requirements:** Requirement 1.1.2.7
+
+#### Precondition(s):
+* User must be logged in.
+
+#### Steps
+
+Step | Description | Test Data | Expected Result | Actual Result | Status | Notes
+--- | --- | --- | --- | --- | --- | ---
+1 | User goes to the heritage item page that they want to comment on | URL | Page of the relevant heritage item | --- | --- | ---
+2 | User clicks on the "Make a comment" button. | Comment button | A text box appears | --- | --- | ---
+3 | User writes a comment | Text | --- | --- | --- | ---
+4 | User saves the comment | Save button | Success message | --- | --- | ---
+
+#### Postcondition(s)
+* The comment will be visible for all users.
