@@ -2,8 +2,6 @@
  
 **Reference to Requirement :** 1.6.1
 
-**Module Name :** Main page
-
 **Case Title :** Show popular heritage items
 
 **Test Case Design By:** Mustafa Feyzioğlu
@@ -31,8 +29,6 @@ Step | Description | Test Data | Expected Result | Actual Result | Status | Note
  
 **Reference to Requirement :** 1.6.2
 
-**Module Name :** Main page
-
 **Case Title :** Show recommended heritage items
 
 **Test Case Design By:** Mustafa Feyzioğlu
@@ -59,8 +55,6 @@ Step | Description | Test Data | Expected Result | Actual Result | Status | Note
 # Test Case ID : TC_Create_Anno
  
 **Reference to Requirement :** 1.1.2.2
-
-**Module Name :** Heritage Item
 
 **Case Title :** Create Annotation
 
