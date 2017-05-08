@@ -4,8 +4,6 @@
 
 **Module Name :** Main page
 
-**Case Priority :** Medium
-
 **Case Title :** Show popular heritage items
 
 **Test Case Design By:** Mustafa Feyzioğlu
@@ -35,8 +33,6 @@ Step | Description | Test Data | Expected Result | Actual Result | Status | Note
 
 **Module Name :** Main page
 
-**Case Priority :** Medium
-
 **Case Title :** Show recommended heritage items
 
 **Test Case Design By:** Mustafa Feyzioğlu
@@ -65,8 +61,6 @@ Step | Description | Test Data | Expected Result | Actual Result | Status | Note
 **Reference to Requirement :** 1.1.2.2
 
 **Module Name :** Heritage Item
-
-**Case Priority :** High
 
 **Case Title :** Create Annotation
 
