@@ -114,8 +114,32 @@ Step | Description | Test Data | Expected Result | Actual Result | Status | Note
 --- | --- | --- | --- | --- | --- | ---
 1 | User goes to the heritage item page that they want to comment on | URL | Page of the relevant heritage item | --- | --- | ---
 2 | User clicks on the "Make a comment" button. | Comment button | A text box appears | --- | --- | ---
-3 | User writes a comment | Text | --- | --- | --- | ---
+3 | User writes a comment | "This is a new comment." | --- | --- | --- | ---
 4 | User saves the comment | Save button | Success message | --- | --- | ---
+
+#### Postcondition(s)
+* The comment will be visible for all users.
+
+# Test Case 5
+
+**Title:** Commenting on Another Comment
+
+**Description:** Making a comment on an existing comment
+
+**Related Requirements:** Requirement 1.1.2.8
+
+#### Precondition(s)
+* User must be logged in.
+* User must navigate to a heritage item page.
+
+#### Steps
+
+Step | Description | Test Data | Expected Result | Actual Result | Status | Notes
+--- | --- | --- | --- | --- | --- | ---
+1 | User clicks on a comment. | ID of the comment | Comment details are shown | --- | --- | ---
+2 | User clicks on the reply button | Reply button | A text box appears | --- | --- | ---
+3 | User writes a comment | "This is a reply to your comment." | --- | --- | --- | ---
+4 | User saves their comment. | Save button | Success message | --- | --- | ---
 
 #### Postcondition(s)
 * The comment will be visible for all users.
