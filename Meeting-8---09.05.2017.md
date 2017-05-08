@@ -1,4 +1,4 @@
-**Location: Skype**
+**Location: Discord**
 
 **Date/Time: 07.05.2017 / 21:00**
 
