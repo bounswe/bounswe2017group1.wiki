@@ -1,10 +1,10 @@
-#**What is an API?**
+# **What is an API?**
 
 API stands for the abbreviation application programming interface. As is already apparent from the term, APIs are essentially interfaces. An interface allows communication and interaction between two systems. In this way, the user is able to communicate with the user via a computer.
 However, when APIs are spoken of in the Internet, so-called web service APIs or Web APIs are often meant, interfaces to and from websites and web applications. The best example is twitter api.
 
-#**TWITTER API**
-##**How to install and use the Twitter-API**
+# **TWITTER API**
+## **How to install and use the Twitter-API**
 
 First you need to go https://apps.twitter.com/ and login with your twitter account. Then you can create an application and get a API key related to that application and our twitter account. Beware consumer key(API key) should never be human readable in your application because people can get the private data in your twitter account with that key.
 After we get our key we can start using the API. In this tutorial I will use python and related twitter library. If you are a first time user like me you can easily download the library by using pip package manager or a program like that. For **pip** the related terminal command is gonna be:
@@ -102,20 +102,20 @@ Search API is easy to use. We just need to replace below code's \<query\> part w
 ```
 https://api.twitter.com/1.1/search/tweets.json?q=<query>
 ```
-###**Query Examples**
+### **Query Examples**
 + \#haiku \#poetry
 + "happy hour" :)
 
 Queries should be url encoded before copied to \<query\> paramater.
 
-###**Url Encoded Examples**
+### **Url Encoded Examples**
 + %23haiku+%23poetry
 + %22happy%20hour%22%20%3A%29
 
 ***
 
-##**TWITTER API USE CASE:**
-###**Sending email of tweets which include our keywords with IBM Bluemix NodeRed**
+## **TWITTER API USE CASE:**
+### **Sending email of tweets which include our keywords with IBM Bluemix NodeRed**
 
 IBM Bluemix is a cloud platform that fits into the PaaS in "aaS" categories. Bluemix has so many solutions with using many great APIs and therefore developing an app is so easy in Bluemix. 
 
@@ -149,7 +149,7 @@ References:
 
 ***
 
-##**History of the Twitter API**
+## **History of the Twitter API**
 
 On September 20, 2006 Twitter introduced the Twitter API to the world with that blog post:
 
@@ -165,7 +165,7 @@ Among the early third party apps, TinyURL and bit.ly enabled URL shortening with
 
 ***
 
-#**INSTAGRAM API**
+# **INSTAGRAM API**
 
 Instagram is one of the popular social media platforms. Apart from the social media feature of the Instagram, it is a very successful startup that we as computer engineering students should take as a model. Instagram is founded in 2010 and is sold to Facebook for 1 billion dollars. 
 
@@ -173,7 +173,7 @@ Instagram also has a very useful API as many big companies does.We, as users, ca
 
 Thanks to Instagram's excellent API, many useful applications have been developed such as witness finding app for crimes etc. API allows us to **post comments** or **like specific media**, but unfortunately, we can not upload media for now. To take information about full functionalities of Instagram API, you can always look at [the documentation](https://instagram.com/developer/endpoints/). 
 
-##**References**
+## **References**
 
 https://www.quora.com/What-is-an-API-4
 
