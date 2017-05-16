@@ -6,6 +6,7 @@ In this API we have a post and a get method to add a student to our database and
 # GET /api/students
 It returns all students without any parameter.
 ## Resource URL
+http://ec2-52-59-206-211.eu-central-1.compute.amazonaws.com/api/students?format=json
 ## Resource Information
 |  |  |
 | ------------- | ------------- |
@@ -21,6 +22,7 @@ GET http://127.0.0.1:8000/api/students/
 # POST /api/students
 It creates a new student with the given name, number, gpa, department and university. Then it saves it to the database.
 ## Resource URL
+http://ec2-52-59-206-211.eu-central-1.compute.amazonaws.com/api/students?format=json
 ## Resource Information
 
 |  |  |
