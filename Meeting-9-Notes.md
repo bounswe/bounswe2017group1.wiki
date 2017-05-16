@@ -8,6 +8,7 @@
 * Hakan Şirin
 * Taha Metin Bayi
 * Ceyhun Uzunoğlu
+* Mustafa Feyzioğlu
 
 # Preperation before meeting
 
@@ -22,10 +23,10 @@
 # Outcomes
 
 - We decided to work on 2 groups.
-- Firs group's job is that deploying the software
+- First group's job is that deploying the software
 - 2 people assigned to first group's work.
 - Second group's job is writing the documentation.
-- 1 people assigned for second group's work.
+- 2 people assigned for second group's work.
 - Another person is assigned to prepare the meeting notes.
 
 # TODOs
@@ -37,7 +38,7 @@
    * _Open the necessary issues._
 
 ### Assignment 2
-- **Assignee: Hakan Şirin**
+- **Assignee: Hakan Şirin, Mustafa Feyzioğlu**
 - **Deadline: 16.05.2017 11:00**
 - **Assigned works:**
    * _Creating the API documentation._
