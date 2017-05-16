@@ -26,7 +26,7 @@ In this project, we will develop a software that gather cultural heritage data b
 * [Meeting 6 - 08.03.2017](https://github.com/bounswe/bounswe2017group1/wiki/Meeting-6-Notes)
 * [Meeting 7 - 15.03.2017](https://github.com/bounswe/bounswe2017group1/wiki/Meeting-7-Notes)
 * [Meeting 8 - 07.05.2017](https://github.com/bounswe/bounswe2017group1/wiki/Meeting-8-Notes)
-* [Meeting 9 - 17.05.2017](https://github.com/bounswe/bounswe2017group1/wiki/Meeting-9-Notes)
+* [Meeting 9 - 15.05.2017](https://github.com/bounswe/bounswe2017group1/wiki/Meeting-9-Notes)
 
 
 # Assignments
