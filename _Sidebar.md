@@ -1,13 +1,14 @@
 # Meetings
 * [Meeting 1 - 07.02.2017](https://github.com/bounswe/bounswe2017group1/wiki/Meeting-1-Notes)
-* [Meeting 2 - 13.02.2017](https://github.com/bounswe/bounswe2017group1/wiki/Meeting-2-Notes)
-* [Meeting 3 - 22.02.2017](https://github.com/bounswe/bounswe2017group1/wiki/Meeting-3-Notes)
-* [Meeting 4 - 01.03.2017](https://github.com/bounswe/bounswe2017group1/wiki/Meeting-4-Notes)
+* [Meeting 2 - 16.02.2017](https://github.com/bounswe/bounswe2017group1/wiki/Meeting-2-Notes)
+* [Meeting 3 - 21.02.2017](https://github.com/bounswe/bounswe2017group1/wiki/Meeting-3-Notes)
+* [Meeting 4 - 23.03.2017](https://github.com/bounswe/bounswe2017group1/wiki/Meeting-4-Notes)
 * [Customer Meeting 1 - 02.03.2017](https://github.com/bounswe/bounswe2017group1/wiki/Customer-Meeting-1-Notes)
-* [Meeting 5 - 08.03.2017](https://github.com/bounswe/bounswe2017group1/wiki/Meeting-5-Notes)
-* [Meeting 6 - 15.03.2017](https://github.com/bounswe/bounswe2017group1/wiki/Meeting-6-Notes)
-* [Meeting 7 - 23.03.2017](https://github.com/bounswe/bounswe2017group1/wiki/Meeting-Notes---23.02.2017)
-* [Meeting 8 - 08.05.2017](https://github.com/bounswe/bounswe2017group1/wiki/Meeting-8---09.05.2017)
+* [Meeting 5 - 01.03.2017](https://github.com/bounswe/bounswe2017group1/wiki/Meeting-5-Notes)
+* [Meeting 6 - 08.03.2017](https://github.com/bounswe/bounswe2017group1/wiki/Meeting-6-Notes)
+* [Meeting 7 - 15.03.2017](https://github.com/bounswe/bounswe2017group1/wiki/Meeting-7-Notes)
+* [Meeting 8 - 07.05.2017](https://github.com/bounswe/bounswe2017group1/wiki/Meeting-8-Notes)
+* [Meeting 9 - 17.05.2017](https://github.com/bounswe/bounswe2017group1/wiki/Meeting-9-Notes)
 
 # PreMeeting Notes
 * [Summary of the documentation](https://github.com/bounswe/bounswe2017group1/wiki/Project-Description-Summary) 
