@@ -23,5 +23,8 @@ It creates a new student with the given name, number, gpa, department and univer
 | university | yes | University name that the student pursues his/her/degree | Bogazici University |
 
 ## Example Request
-[Example Request](https://github.com/bounswe/bounswe2017group1/blob/master/pics/Screen%20Shot%202017-05-16%20at%2011.02.27%20AM.png?raw=true)
+![Example Request](https://github.com/bounswe/bounswe2017group1/blob/master/pics/Screen%20Shot%202017-05-16%20at%2011.02.27%20AM.png?raw=true)
+
+## Example Response
+![Example Response](https://github.com/bounswe/bounswe2017group1/blob/master/pics/Screen%20Shot%202017-05-16%20at%2011.03.39%20AM.png?raw=true)
  
