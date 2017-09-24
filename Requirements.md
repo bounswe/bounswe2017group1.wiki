@@ -28,7 +28,7 @@
       * 1.1.2.6 Registered users shall be log in with their username and password.
       * 1.1.2.7 Registered users can comment to heritage items.
       * 1.1.2.8 Registered users can comment to previous comments.
-      * 1.1.2.9 Registered users can edit the annotations, heritage items and comments they own.
+      * 1.1.2.9 Registered users can upvote and downvote heritage items.
 
 ### 1.2.Heritage Items
    * 1.2.1 Heritage items shall have a description.
