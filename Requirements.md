@@ -15,7 +15,7 @@
       * 1.1.1.1 Guest users shall be able to search for heritage items.
       * 1.1.1.2 Guest users shall be able to register and become a registered user.
           * 1.1.1.2.1 Guest users shall be able to register via their email address.
-          * 1.1.1.2.2 Guest users shall verify their email address in order to have their registrations confirmed.
+        
       * 1.1.1.3 Guest users shall be able to view the content of a cultural heritage item.
    * 1.1.2 Registered Users
       * 1.1.2.1 Registered users shall be able to create cultural heritage items.
