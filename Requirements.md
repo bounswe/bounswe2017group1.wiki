@@ -64,7 +64,7 @@
        * 1.4.1.1 Registered users shall comment on cultural heritage items.
        * 1.4.1.2 Registered users shall comment on other comments.
    * 1.4.2 All users shall be able to read comments.
-   * 1.4.3 Registered users shall be able to edit and/or delete their own comments.
+   * 1.4.3 Registered users shall be able to delete their own comments.
 
 ### 1.5 Up-voting/Down-voting System
    * 1.5.1 Each heritage items can be up-voted by only registered users.
