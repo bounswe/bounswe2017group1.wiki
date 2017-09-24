@@ -66,9 +66,9 @@
    * 1.4.2 All users shall be able to read comments.
    * 1.4.3 Registered users shall be able to delete their own comments.
 
-### 1.5 Up-voting/Down-voting System
-   * 1.5.1 Each heritage items can be up-voted by only registered users.
-   * 1.5.2 Each heritage items can be up-voted by only registered users only once.
+### 1.5 Upvoting/Downvoting System
+   * 1.5.1 Each heritage items can be upvoted or downvoted and by only registered users.
+   * 1.5.2 Each heritage items can be upvoted or downvoted by only registered users only once.
 
 ### 1.6 Recommendation System and Popular Post Feed
    There is gonna be 3 type of system offered suggestions for users
