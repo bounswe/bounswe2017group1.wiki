@@ -28,6 +28,7 @@
       * 1.1.2.7 Registered users can comment to heritage items.
       * 1.1.2.8 Registered users can comment to previous comments.
       * 1.1.2.9 Registered users can upvote and downvote heritage items.
+      * 1.1.2.10 Registered users shall be able to view the content of a cultural heritage item.
 
 ### 1.2.Heritage Items
    * 1.2.1 Heritage items shall have a description.
