@@ -1,5 +1,5 @@
 # Glossary
-   * 1 Cultural Heritage Item: An item with description that somehow connected to culture and heritage.
+   * 1 Cultural Heritage Item: An item with description that somewhat connected to culture and heritage.
    * 2 Annotations: Any further info regarding an any cultural heritage item as elaboration, translation, meta in- formation, question, and answer.
    * 3 Tag: predefined words that helps categorize and search heritage items and searches.
    * 4 Meta Information: Informations that defines the cultural heritage item as title, geo-tag tag, creator and so forth. 
