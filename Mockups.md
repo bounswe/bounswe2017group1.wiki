@@ -1,10 +1,10 @@
 # **Web Mockups**
 
 ## Home - Unregistered User
-![](https://docs.google.com/uc?export=download&id=0B5I2UKZBgd3wWDNjRlB4VVRnY2c)
+![](https://drive.google.com/open?id=0B7X_tde0MaKoS09Lcm5OMmp4Qzg)
 
 ## Home - Registered
-![](https://docs.google.com/uc?export=download&id=0B5I2UKZBgd3wX1FPNmdibGtwZGM)
+![](https://drive.google.com/open?id=0B7X_tde0MaKoQkdRNTZNZDZ1aEk)
 
 ## Heritage Detail
 ![](https://docs.google.com/uc?export=download&id=0B5I2UKZBgd3wNU9DQ2hvMHYwSlU)
@@ -13,7 +13,7 @@
 ![](https://docs.google.com/uc?export=download&id=0B5I2UKZBgd3wYzU4MmEzal8wWk0)
 
 ## Profile
-![](https://docs.google.com/uc?export=download&id=0B5I2UKZBgd3wR2ZEMWhZUHNrSEk)
+![](https://drive.google.com/open?id=0B7X_tde0MaKoOTlFZmFoT21pVG8)
 
 
 # **Mobile Mockups**
@@ -22,7 +22,7 @@
 ![](https://docs.google.com/uc?export=download&id=0B5I2UKZBgd3waVQ2R01rOUNBQUU)
 
 ## Home 
-![](https://docs.google.com/uc?export=download&id=0B5I2UKZBgd3wcEU5QlZTaEtGdWc)
+![](https://drive.google.com/open?id=0B7X_tde0MaKocEN6aGZVdlRwV0E)
 
 ## Heritage Detail
 ![](https://docs.google.com/uc?export=download&id=0B5I2UKZBgd3wYzc5U193YkhtSTg)
@@ -31,4 +31,4 @@
 ![](https://docs.google.com/uc?export=download&id=0B5I2UKZBgd3wbU1hc0NlTlRDeGM)
 
 ## Profile
-![](https://docs.google.com/uc?export=download&id=0B5I2UKZBgd3wSS1abi1nNW1xajA)
+![](https://drive.google.com/open?id=0B7X_tde0MaKoWUlzZWRTQm5PWTg)
