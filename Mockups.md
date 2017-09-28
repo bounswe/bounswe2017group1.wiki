@@ -16,7 +16,7 @@
 ![](https://github.com/bounswe/bounswe2017group1/blob/master/pics/Web%20Detail.png)
 
 ## Heritage Add
-![](https://docs.google.com/uc?export=download&id=0B5I2UKZBgd3wYzU4MmEzal8wWk0)
+![](https://github.com/bounswe/bounswe2017group1/blob/master/pics/Web-Add.png)
 
 ## Profile
 ![](https://raw.githubusercontent.com/bounswe/bounswe2017group1/master/pics/Profile%20-%20Web.png)
