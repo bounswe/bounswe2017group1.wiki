@@ -45,5 +45,8 @@
 ## Heritage Add
 ![](https://github.com/bounswe/bounswe2017group1/blob/master/pics/Mobile-Add.png)
 
+## Heritage Search
+![](https://github.com/bounswe/bounswe2017group1/blob/master/pics/Mobile-Search.png)
+
 ## Profile
 ![](https://raw.githubusercontent.com/bounswe/bounswe2017group1/master/pics/Profile%20-%20Mobile.png)
