@@ -21,6 +21,9 @@
 ## Heritage Search
 ![](https://github.com/bounswe/bounswe2017group1/blob/master/pics/Web-Search.png)
 
+## Navigation Bar
+![](https://github.com/bounswe/bounswe2017group1/blob/master/pics/Web-Navigation%20Bar.png)
+
 ## Profile
 ![](https://raw.githubusercontent.com/bounswe/bounswe2017group1/master/pics/Profile%20-%20Web.png)
 
