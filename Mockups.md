@@ -43,7 +43,7 @@
 ![](https://github.com/bounswe/bounswe2017group1/blob/master/pics/Mobile%20Detail.png)
 
 ## Heritage Add
-![](https://docs.google.com/uc?export=download&id=0B5I2UKZBgd3wbU1hc0NlTlRDeGM)
+![](https://github.com/bounswe/bounswe2017group1/blob/master/pics/Mobile-Add.png)
 
 ## Profile
 ![](https://raw.githubusercontent.com/bounswe/bounswe2017group1/master/pics/Profile%20-%20Mobile.png)
