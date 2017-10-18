@@ -33,10 +33,13 @@
 ### 1.2.Heritage Items
    * 1.2.1 Heritage items shall have a description.
    * 1.2.2 Heritage items shall have meta information.
-       * 1.2.2.1 Heritage items shall have creation date.
-       * 1.2.2.2 Heritage items shall have a title.
-       * 1.2.2.3 Heritage items can have geo-tag.
-       * 1.2.2.4 Heritage items can have semantic tags.
+       * 1.2.2.1 Heritage items shall have creation date of the heritage item object.
+       * 1.2.2.2 Heritage items shall support a date representation of the time that heritage item actually came into existence.
+           *1.2.2.2.1 It can be a single date.
+           *1.2.2.2.2 It can be duration between two dates.
+       * 1.2.2.3 Heritage items shall have a title.
+       * 1.2.2.4 Heritage items can have geo-tag.
+       * 1.2.2.5 Heritage items can have semantic tags.
    * 1.2.3 Heritage items shall support media representations.
       * 1.2.3.1 The system shall support voice records.
       * 1.2.3.2 The system shall support pictures.
