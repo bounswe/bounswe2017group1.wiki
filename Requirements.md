@@ -35,8 +35,8 @@
    * 1.2.2 Heritage items shall have meta information.
        * 1.2.2.1 Heritage items shall have creation date of the heritage item object.
        * 1.2.2.2 Heritage items shall support a date representation of the time that heritage item actually came into existence.
-           *1.2.2.2.1 It can be a single date.
-           *1.2.2.2.2 It can be duration between two dates.
+           * 1.2.2.2.1 It can be an exact date.
+           * 1.2.2.2.2 It can be duration between two dates.
        * 1.2.2.3 Heritage items shall have a title.
        * 1.2.2.4 Heritage items can have geo-tag.
        * 1.2.2.5 Heritage items can have semantic tags.
@@ -74,7 +74,7 @@
    * 1.5.2 Each heritage items can be upvoted or downvoted by only registered users only once.
 
 ### 1.6 Recommendation System and Popular Post Feed
-   There is gonna be 3 type of system offered suggestions for users
+   There is gonna be 4 type of system offered suggestions for users
    * 1.6.1 There is gonna be popular heritage items which is same for every users.
       * 1.6.1.1 Heritage items are gonna be ordered by the creation date.
       * 1.6.1.2 Heritage items that have bigger score than a threshold will be picked.
@@ -85,6 +85,7 @@
    * 1.6.3 There is gonna be system recommended heritage items specific to the heritage item registered user is displaying.
        * 1.6.3.1 The recommendations will be consist of similar heritage items to the currently displaying heritage item.
        * 1.6.3.2 The recommendation will be consist of heritage items with tags like previously up-voted heritage items` tags.
+   * 1.6.4 There is a also gonna be a fresh section in recommendation system, which will contain most recent heritage item depending on its creation date(1.2.2.1) and is same for all users.
 
 
 ## 2. Non-Functional
