@@ -4,8 +4,8 @@
    * 3 Tag: predefined words that helps categorize and search heritage items and searches.
    * 4 Meta Information: Informations that defines the cultural heritage item as title, geo-tag tag, creator and so forth. 
    * 5 User:
-      * 5.1 Guest user: Any user that visits the web-site without any registration who can view but not edit any heritage items ,annotations and comments.
-      * 5.2 Registered User: Users that passed the log-in process and can edit or create annotation and heritage items and commends in addition to guest user privileges.
+       * 5.1 Guest user: Any user that visits the web-site without any registration who can view but not edit any heritage items ,annotations and comments.
+       * 5.2 Registered User: Users that passed the log-in process and can edit or create annotation and heritage items and commends in addition to guest user privileges.
    * 6 Score: Difference between the number of up-votes and down-votes of a heritage item.
 
 ## 1.Functional
