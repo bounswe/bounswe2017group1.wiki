@@ -11,6 +11,7 @@
 * [Meeting 9 - 15.05.2017](https://github.com/bounswe/bounswe2017group1/wiki/Meeting-9-Notes)
 * [Meeting 10 - 24.09.2017](https://github.com/bounswe/bounswe2017group1/wiki/Meeting-10-Notes)
 * [Meeting 11 - 02.10.2017](https://github.com/bounswe/bounswe2017group1/wiki/Meeting-11---02.10.2017-(Web-&-Backend-Meeting))
+* [Meeting 12 - 19.10.2017](https://github.com/bounswe/bounswe2017group1/wiki/Meeting-12---19-10-2017)
 
 # PreMeeting Notes
 * [Summary of the documentation](https://github.com/bounswe/bounswe2017group1/wiki/Project-Description-Summary) 
