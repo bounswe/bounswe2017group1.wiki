@@ -13,8 +13,8 @@
 * [Meeting 11 - 02.10.2017](https://github.com/bounswe/bounswe2017group1/wiki/Meeting-11---02.10.2017-(Web-&-Backend-Meeting))
 * [Meeting 12 - 19.10.2017](https://github.com/bounswe/bounswe2017group1/wiki/Meeting-12---19-10-2017)
 
-# PreMeeting Notes
-* [Summary of the documentation](https://github.com/bounswe/bounswe2017group1/wiki/Project-Description-Summary) 
+# Tutorials
+* [Git Workflow](https://github.com/bounswe/bounswe2017group1/wiki/Git-Workflow) 
 
 # Assignments
 * [API Research](https://github.com/bounswe/bounswe2017group1/wiki/API-Research)
