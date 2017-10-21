@@ -11,8 +11,10 @@ In this project, we will develop a software that gather cultural heritage data b
 * [Mustafa Feyzioğlu](https://github.com/bounswe/bounswe2017group1/wiki/Mustafa-Feyzio%C4%9Flu)
 * [Ceyhun Uzunoğlu](https://github.com/bounswe/bounswe2017group1/wiki/Ceyhun-Uzuno%C4%9Flu)
 * [Mehmet Sefa Balık](https://github.com/bounswe/bounswe2017group1/wiki/Mehmet-Sefa-Bal%C4%B1k)
-* [Umutcan Uvut](https://github.com/bounswe/bounswe2017group1/wiki/Umutcan-Uvut)
 * [Mehmet Gülşen](https://github.com/bounswe/bounswe2017group1/wiki/Mehmet-G%C3%BCl%C5%9Fen)
+* [Basri Yılmaztürk](https://github.com/bounswe/bounswe2017group1/wiki/basriyilmazturk)
+* Ali Kireçligöl
+* Yiğit Alperen Bildik
 
 # **What we are doing?**
 # Meetings
@@ -26,6 +28,9 @@ In this project, we will develop a software that gather cultural heritage data b
 * [Meeting 7 - 15.03.2017](https://github.com/bounswe/bounswe2017group1/wiki/Meeting-7-Notes)
 * [Meeting 8 - 07.05.2017](https://github.com/bounswe/bounswe2017group1/wiki/Meeting-8-Notes)
 * [Meeting 9 - 15.05.2017](https://github.com/bounswe/bounswe2017group1/wiki/Meeting-9-Notes)
+* [Meeting 10 - 24.09.2017](https://github.com/bounswe/bounswe2017group1/wiki/Meeting-10-Notes)
+* [Meeting 11 - 02.10.2017](https://github.com/bounswe/bounswe2017group1/wiki/Meeting-11---02.10.2017-(Web-&-Backend-Meeting))
+* [Meeting 12 - 19.10.2017](https://github.com/bounswe/bounswe2017group1/wiki/Meeting-12---19-10-2017)
 
 
 # Assignments
