@@ -13,6 +13,11 @@
 * [Meeting 11 - 02.10.2017](https://github.com/bounswe/bounswe2017group1/wiki/Meeting-11---02.10.2017-(Web-&-Backend-Meeting))
 * [Meeting 12 - 19.10.2017](https://github.com/bounswe/bounswe2017group1/wiki/Meeting-12---19-10-2017)
 
+# Milestones
+* [Milestone-1-Report - 19.10.2017](https://github.com/bounswe/bounswe2017group1/wiki/Milestone-1-Report)
+
+
+
 # Tutorials
 * [Git Workflow](https://github.com/bounswe/bounswe2017group1/wiki/Git-Workflow) 
 
