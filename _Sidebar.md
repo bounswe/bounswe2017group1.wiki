@@ -17,7 +17,7 @@
 * [Milestone 1 Report](https://github.com/bounswe/bounswe2017group1/wiki/Milestone-1-Report)
 * [Milestone 1 Web Frontend](https://github.com/bounswe/bounswe2017group1/wiki/Milestone-1-Frontend-ScreenShots
 )
-* [Milestone 1 Web Android](https://github.com/bounswe/bounswe2017group1/wiki/Milestone-1-Android-ScreenShots
+* [Milestone 1 Android](https://github.com/bounswe/bounswe2017group1/wiki/Milestone-1-Android-ScreenShots
 )
 
 
