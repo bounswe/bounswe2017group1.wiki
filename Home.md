@@ -16,7 +16,7 @@ In this project, we will develop a software that gather cultural heritage data b
 * Ali Kireçligöl
 * Yiğit Alperen Bildik
 
-# **What we are doing?**
+# **Milestones**
 # Meetings
 * [Meeting 1 - 07.02.2017](https://github.com/bounswe/bounswe2017group1/wiki/Meeting-1-Notes)
 * [Meeting 2 - 16.02.2017](https://github.com/bounswe/bounswe2017group1/wiki/Meeting-2-Notes)
