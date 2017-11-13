@@ -1,9 +1,9 @@
-**Location: BM Outside Banks**
+**Location: BM Outside Bench**
 
 **Date/Time: 09.11.2017 / 14:00-15:00**
 
 # Attendies
-
+https://github.com/bounswe/bounswe2017group1/wiki/meeting071113/_edit#
 * Mustafa Feyzioglu
 * Hakan Şirin
 * Ali Kireçligöl
