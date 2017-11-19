@@ -13,7 +13,7 @@ In this project, we will develop a software that gather cultural heritage data b
 * [Mehmet Sefa Balık](https://github.com/bounswe/bounswe2017group1/wiki/Mehmet-Sefa-Bal%C4%B1k)
 * [Mehmet Gülşen](https://github.com/bounswe/bounswe2017group1/wiki/Mehmet-G%C3%BCl%C5%9Fen)
 * [Basri Yılmaztürk](https://github.com/bounswe/bounswe2017group1/wiki/basriyilmazturk)
-* Ali Kireçligöl
+* [Ali Kireçligöl](https://github.com/bounswe/bounswe2017group1/wiki/Ali-Kire%C3%A7lig%C3%B6l)
 * Yiğit Alperen Bildik
 
 # **Milestones**
