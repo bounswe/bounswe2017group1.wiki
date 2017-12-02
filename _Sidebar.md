@@ -39,7 +39,7 @@
 * [Project Plan](https://github.com/bounswe/bounswe2017group1/wiki/Project-Plan)
 * [Use Case Diagram](https://github.com/bounswe/bounswe2017group1/wiki/Use-Case-Diagram)
 * [Test Plan](https://github.com/bounswe/bounswe2017group1/wiki/Test-Plan)
-* [API Documentation](https://github.com/bounswe/bounswe2017group1/wiki/API-Documentation)
+* [Fall Sem. API Documentation](https://github.com/bounswe/bounswe2017group1/wiki/API-Documentation)
 
 # Diagrams
 * [Class Diagram](https://github.com/bounswe/bounswe2017group1/wiki/Class-Diagram)
