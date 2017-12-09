@@ -25,6 +25,7 @@
 )
 * [Milestone 1 Android](https://github.com/bounswe/bounswe2017group1/wiki/Milestone-1-Android-ScreenShots
 )
+* [Milestone 2 Report](https://github.com/bounswe/bounswe2017group1/wiki/Milestone-2-Report)
 
 
 
