@@ -3,7 +3,8 @@
 We are young talents from Boğaziçi University, taking Cmpe352&Cmpe451 courses that require us to make this great project CultureMania. 
 
 In this project, we will develop a software that gather cultural heritage data by using crowd-sourcing technique and present all acquired data to humanity generously.
-#Project
+
+#**Project**
 * [Projec Description](https://piazza-resources.s3.amazonaws.com/iy2vi1es6ta4jc/iz5125rtyyn30s/projectdescription.pdf?AWSAccessKeyId=AKIAIEDNRLJ4AZKBW6HA&Expires=1512821729&Signature=L4It%2BgFuCLOT3BtNcR1kAOSFO68%3D)
 
 # **Who we are?**
