@@ -21,6 +21,7 @@ In this project, we will develop a software that gather cultural heritage data b
 
 # **Milestones**
 * [Milestone 1 Report](https://github.com/bounswe/bounswe2017group1/wiki/Milestone-1-Report)
+* [Milestone 2 Report](https://github.com/bounswe/bounswe2017group1/wiki/Milestone-2-Report)
 # Meetings
 * [Meeting 1 - 07.02.2017](https://github.com/bounswe/bounswe2017group1/wiki/Meeting-1-Notes)
 * [Meeting 2 - 16.02.2017](https://github.com/bounswe/bounswe2017group1/wiki/Meeting-2-Notes)
