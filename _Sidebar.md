@@ -16,6 +16,9 @@
 * [Meeting 14 - 09.11.2017](https://github.com/bounswe/bounswe2017group1/wiki/Meeting-14-notes)
 * [Meeting 15 - 27.11.2017](https://github.com/bounswe/bounswe2017group1/wiki/Meeting-15-Notes)
 
+# Project
+* [Project Description](https://piazza-resources.s3.amazonaws.com/iy2vi1es6ta4jc/iz5125rtyyn30s/projectdescription.pdf?AWSAccessKeyId=AKIAIEDNRLJ4AZKBW6HA&Expires=1512821729&Signature=L4It%2BgFuCLOT3BtNcR1kAOSFO68%3D)
+
 # Milestones
 * [Milestone 1 Report](https://github.com/bounswe/bounswe2017group1/wiki/Milestone-1-Report)
 * [Milestone 1 Web Frontend](https://github.com/bounswe/bounswe2017group1/wiki/Milestone-1-Frontend-ScreenShots
