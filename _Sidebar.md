@@ -17,7 +17,7 @@
 * [Meeting 15 - 27.11.2017](https://github.com/bounswe/bounswe2017group1/wiki/Meeting-15-Notes)
 
 # Project
-* [Project Description](https://www.dropbox.com/sh/8oebnbzittof23z/AABK7t2zJqH2aj03mTxV96rDa?dl=0)
+* [Project Description](https://github.com/bounswe/bounswe2017group1/blob/master/projectdescription.pdf)
 
 # Milestones
 * [Milestone 1 Report](https://github.com/bounswe/bounswe2017group1/wiki/Milestone-1-Report)
