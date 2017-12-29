@@ -18,6 +18,7 @@
 
 # Project
 * [Project Description](https://github.com/bounswe/bounswe2017group1/blob/master/projectdescription.pdf)
+* [REST API Documentation](https://github.com/bounswe/bounswe2017group1/wiki/API-Documentation)
 
 # Milestones
 * [Milestone 1 Report](https://github.com/bounswe/bounswe2017group1/wiki/Milestone-1-Report)
