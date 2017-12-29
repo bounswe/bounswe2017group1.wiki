@@ -6,7 +6,8 @@ In this project, we will develop a software that gather cultural heritage data b
 
 # **Project**
 * [Project Description](https://github.com/bounswe/bounswe2017group1/blob/master/projectdescription.pdf)
-* [REST API Documentation](https://github.com/bounswe/bounswe2017group1/wiki/API-Documentation)
+* [Backend REST API Documentation](https://github.com/bounswe/bounswe2017group1/wiki/API-Documentation)
+* [Datamuse API Guide](https://github.com/bounswe/bounswe2017group1/wiki/Datamuse-API-Guide)
 
 # **Who we are?**
 * [Hakan Şirin (Communicator)](https://github.com/bounswe/bounswe2017group1/wiki/Hakan-Sirin)
