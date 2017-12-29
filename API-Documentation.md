@@ -1,3 +1,6 @@
+This is where the REST API rests: 
+    `ec2-18-196-2-56.eu-central-1.compute.amazonaws.com:3000/api/`
+
 ## Headers
 
 Content-Type: "application/json"
