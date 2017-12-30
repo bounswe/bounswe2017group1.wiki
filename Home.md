@@ -5,7 +5,7 @@ We are young talents from Boğaziçi University, taking Cmpe352&Cmpe451 courses 
 In this project, we will develop a software that gather cultural heritage data by using crowd-sourcing technique and present all acquired data to humanity generously.
 
 # **Project**
-* [Project Description](https://github.com/bounswe/bounswe2017group1/blob/master/projectdescription.pdf)
+* [Project Description](https://github.com/bounswe/bounswe2017group1/blob/master/resources/projectdescription.pdf)
 * [Backend REST API Documentation](https://github.com/bounswe/bounswe2017group1/wiki/API-Documentation)
 * [Datamuse API Guide](https://github.com/bounswe/bounswe2017group1/wiki/Datamuse-API-Guide)
 
