@@ -17,7 +17,7 @@
 * [Meeting 15 - 27.11.2017](https://github.com/bounswe/bounswe2017group1/wiki/Meeting-15-Notes)
 
 # Project
-* [Project Description](https://github.com/bounswe/bounswe2017group1/blob/master/projectdescription.pdf)
+* [Project Description](https://github.com/bounswe/bounswe2017group1/blob/master/resources/projectdescription.pdf)
 * [REST API Documentation](https://github.com/bounswe/bounswe2017group1/wiki/API-Documentation)
 
 # Milestones
