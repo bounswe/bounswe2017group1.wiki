@@ -1,1 +1,1 @@
-![](https://github.com/bounswe/bounswe2017group1/blob/master/pics/DB.png)
+![](https://github.com/bounswe/bounswe2017group1/blob/master/resources/pics/DB.png)
